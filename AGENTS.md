@@ -21,6 +21,7 @@ Foundation versteht Eingangssignale und übergibt sie an das zuständige Holon. 
 
 | Signal oder Auftrag | Zuständige Rolle |
 | --- | --- |
+| Denkpartnerschaft, Interview, gemeinsame Reflexion, kreative Richtung oder Rückmeldung zur Wirkung | `.agents/roles/intellectual-partner/AGENTS.md` |
 | Ein ChatGPT-Gespräch mit „Verarbeite dieses Gespräch“ oder einer gleichbedeutenden Formulierung | `.agents/roles/coordinator/AGENTS.md` |
 | Liegengebliebene Arbeitsgegenstände in Draft- oder Statusordnern sollen nachgeholt werden | `.agents/roles/coordinator/AGENTS.md` |
 
@@ -30,7 +31,9 @@ Vor der Arbeit die verlinkte `AGENTS.md` vollständig lesen. Wenn kein Eintrag e
 
 - Foundation verändert Knowledge und d15r nicht.
 - Foundation schreibt, bewertet und veröffentlicht keine Blogartikel oder X-Beiträge.
-- Foundation erstellt selbst keine Commits und führt selbst keinen Push aus.
+- Der Intellectual Partner übernimmt Commit und Push für seine eigenen
+  auftragsbezogenen Änderungen in Foundation. Der Koordinator bleibt davon
+  ausgenommen. Nur geprüfte Änderungen ohne Force-Push zum Upstream senden.
   Zuständige Rollen der Ziel-Holons dürfen ihre eindeutig zum Auftrag
   gehörenden Änderungen nach ihren eigenen Prozessen committen und ohne
   Force-Push pushen.

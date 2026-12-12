@@ -12,10 +12,13 @@
     "Terrasse",
     "Holon",
     "Holons",
-    "Fraktalität"
+    "Fraktalität",
+    "Zyklus",
+    "Generation",
+    "Generationen"
   ],
   "korrektur": "Der Assistent hat Kapazität wiederholt zu leistungsbezogen erklärt. Selbst den Nachmittag mit Freunden hat er durch einen künftigen Ertrag zu rechtfertigen versucht. Ein gutes Leben umfasst viele Bereiche. Beim nächsten Beispiel auf das Zusammenspiel und beide Richtungen achten.",
-  "textspur": "Im Holon Weltmodell die IDs kapazitaet, passung, doppelte-aufwaertsspirale, fraktal und schoenheit gezielt abrufen.",
+  "textspur": "Im Holon Weltmodell die IDs kapazitaet, passung, doppelte-aufwaertsspirale, fraktal und schoenheit gezielt abrufen. Moment, Tag, Jahr und Generation sind Beispiele desselben Zyklus. Die Generation nicht erneut als neue Idee präsentieren.",
   "blog": [
     "2026-09-27 Wenn Energie nicht sofort wieder arbeiten muss.md",
     "2026-10-26 Kapazitaet entsteht zwischen den Teilen.md"
@@ -32,5 +35,12 @@
     "doppelte-aufwaertsspirale",
     "schoenheit",
     "fraktal"
-  ]
+  ],
+  "modellbegriffe": {
+    "kapazitaet": [
+      "Zyklus",
+      "Generation",
+      "Generationen"
+    ]
+  }
 }

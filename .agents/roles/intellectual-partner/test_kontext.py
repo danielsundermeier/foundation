@@ -8,7 +8,8 @@ class MemoryTest(unittest.TestCase):
         self.nodes = load(ROOT / "gedaechtnis")
 
     def test_routing(self):
-        for query, key in [("Stipendium", "architekt"), ("müde", "wahrnehmung"),
+        for query, key in [("Muskelaufbau", "weltmodell"), ("Zyklus", "passung"),
+                           ("Stipendium", "architekt"), ("müde", "wahrnehmung"),
                            ("Selbstoptimierung", "lebensbereiche"),
                            ("Freunde auf der Terrasse", "passung"),
                            ("Basketball", "erfolg"), ("Kapazitaet", "passung"),

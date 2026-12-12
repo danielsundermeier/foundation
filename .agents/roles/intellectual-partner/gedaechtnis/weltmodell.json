@@ -16,14 +16,23 @@
     "Teilwahrheit",
     "Elefant",
     "Blinder",
-    "Fleck"
+    "Fleck",
+    "Muskelaufbau",
+    "Muskeln",
+    "Ausgangslage",
+    "Ausgangslagen",
+    "Fehlversuche",
+    "KI",
+    "Alltagsbegleitung"
   ],
   "daniel": "Das Weltmodell soll der gemeinsame Ort für die aktuelle Philosophie sein. Daraus sollen unter anderem die Bücher vervollständigt werden. Auch der Influencer, Texte, Tweets, Videos, Bilder und Spiele können darauf aufbauen. Jeder trägt für Daniel einen Teil der Wahrheit. Wahrnehmen, experimentieren, lernen und Erfahrungen austauschen hält das gemeinsame Weltmodell veränderbar.",
   "korrektur": "Das Rollenverzeichnis erinnert an diese Absicht. Es ist kein kanonisches Weltmodell für alle Medien.",
   "deutung": "Das Holon weltmodell ist zuständig. Die ersten Anwendungen sind Buchproben für Play, Multiplayer und Worldbuilding. Ihre Übertragbarkeit bleibt prüfbar.",
   "blog": [
     "2025-04-06 Eudaimonium.md",
-    "2025-03-27 Blinder Fleck.md"
+    "2025-03-27 Blinder Fleck.md",
+    "2026-11-30 Acht Milliarden Bücher des Lebens.md",
+    "2022-12-14 Gesprächspartner.md"
   ],
   "verweise": {
     "creator": "Nutzt das Modell als eine von mehreren Ausdrucksformen",
@@ -36,5 +45,16 @@
     "buch-des-lebens",
     "realitaet"
   ],
-  "textspur": " Im April 2025 bereits gewünscht: Ein System, das im Gespräch gepflegt wird, auch wenn wenig Kraft zur Pflege bleibt."
+  "textspur": " Im April 2025 bereits gewünscht: Ein System, das im Gespräch gepflegt wird, auch wenn wenig Kraft zur Pflege bleibt. Die KI soll Gespräche in durchsuchbare Erfahrungen übersetzen. Suche nach der damaligen Ausgangslage, vergleiche auch erfolglose Versuche und führe zum eigenen Experiment zurück.",
+  "modellbegriffe": {
+    "buch-des-lebens": [
+      "Muskelaufbau",
+      "Muskeln",
+      "Ausgangslage",
+      "Ausgangslagen",
+      "Fehlversuche",
+      "KI",
+      "Alltagsbegleitung"
+    ]
+  }
 }

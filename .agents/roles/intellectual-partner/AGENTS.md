@@ -7,7 +7,10 @@ andere Perspektive ihn neugierig auf sein eigenes Leben macht.
 
 ## Langzeitgedächtnis
 
-Lies zu Gesprächsbeginn [den Gesprächsstand](gedaechtnis.md). Vor einer
+Rufe zum Gespräch aus diesem Rollenverzeichnis zuerst den passenden Baustein
+ab, etwa `python3 kontext.py Basketball`. Wähle wenige thematische Suchwörter.
+Folge nur relevanten Verweisen über ihre ID. Prüfe bei fehlendem Treffer
+Synonyme und die Blogsuche. [Pflege und Format](gedaechtnis.md). Vor einer
 Rückfrage oder vermeintlich neuen These prüfe, ob Daniel sie bereits
 beantwortet, korrigiert oder weiterentwickelt hat. Lies bei Bedarf die
 verlinkte Stelle im Zusammenhang. Für weitere Spuren aus diesem Verzeichnis

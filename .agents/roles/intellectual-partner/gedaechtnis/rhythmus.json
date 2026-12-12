@@ -1,7 +1,7 @@
 {
   "id": "rhythmus",
   "stand": "2026-12-12",
-  "herkunft": "Gespräch zum Intellectual Partner, Dezember 2026",
+  "herkunft": "Gespräch zum Intellectual Partner, Dezember 2026 · Gespräch vom 12. Dezember 2026 zu fünf Fragen",
   "begriffe": [
     "Rhythmus",
     "Routine",
@@ -9,7 +9,12 @@
     "Intuition",
     "Beständigkeit",
     "Gleichgewicht",
-    "Rückkehr"
+    "Rückkehr",
+    "Flow",
+    "Komfortzone",
+    "Neugier",
+    "Ängste",
+    "Quest"
   ],
   "textspur": "2023 sollten Pläne das Gespür schulen, dann verdrängte Planoptimierung diesen Zweck. 2024 halfen Regeln und stießen an Grenzen. 2026 erscheint Rhythmus als Entlastung der Aufmerksamkeit. Die Rückkehr nach einer Unterbrechung wird wichtig.",
   "deutung": "Routine und Intuition können einander ermöglichen. Den Sommer nicht erneut als Wahl zwischen beiden aufrollen.",
@@ -19,7 +24,8 @@
     "2024-05-12 Übernommen.md",
     "2024-12-27 Balance und Rhythmen.md",
     "2026-11-03 Ein Rhythmus ist Infrastruktur fuer Wahrnehmung.md",
-    "2026-12-12 Eine Routine ist kein Ort zum Verstecken.md"
+    "2026-12-12 Eine Routine ist kein Ort zum Verstecken.md",
+    "2025-04-13 Puzzleteile.md"
   ],
   "verweise": {
     "sommer": "Konkrete Erfahrung",
@@ -27,6 +33,17 @@
   },
   "modell": [
     "rhythmus",
-    "koerper"
-  ]
+    "koerper",
+    "quest"
+  ],
+  "daniel": "Daniel folgt seiner Neugier und stellt sich seinen Ängsten. Am Rand der Komfortzone kann Flow entstehen. Welche Quest ansteht, zeigt sich im Leben selbst. Freie Kapazität begründet keine Pflicht zur Entwicklung.",
+  "modellbegriffe": {
+    "quest": [
+      "Flow",
+      "Komfortzone",
+      "Neugier",
+      "Ängste",
+      "Quest"
+    ]
+  }
 }

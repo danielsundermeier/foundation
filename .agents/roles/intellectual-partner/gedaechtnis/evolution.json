@@ -1,7 +1,7 @@
 {
   "id": "evolution",
   "stand": "2026-12-12",
-  "herkunft": "Gespräch zum Intellectual Partner, Dezember 2026",
+  "herkunft": "Gespräch zum Intellectual Partner, Dezember 2026 · Gespräch vom 12. Dezember 2026 zu fünf Fragen",
   "begriffe": [
     "Evolution",
     "Fog",
@@ -10,15 +10,23 @@
     "Experiment",
     "Lernen",
     "Bausteine",
-    "Grundlagen"
+    "Grundlagen",
+    "Generatorfunktion",
+    "Generator",
+    "Erbse",
+    "Prinzessin",
+    "fraktal",
+    "Muster"
   ],
-  "daniel": "Kleine günstige Schritte lichten den Fog of War. Jeder Versuch liefert Informationen und kann die Voraussetzungen für neue Möglichkeiten schaffen.",
+  "daniel": "Kleine günstige Schritte lichten den Fog of War. Jeder Versuch liefert Informationen und kann die Voraussetzungen für neue Möglichkeiten schaffen. Daniel prüft vermutete Muster durch Experimente auf anderen Ebenen. Scheitert der Transfer, bleibt die Allgemeinheit der Regel oder das eigene Verständnis fraglich. Wenn alles an seinen Platz fällt und ein Kind die Erklärung verstehen kann, erkennt er darin ein Zeichen für Verständnis.",
   "textspur": "Wachstum verändert den Boden. Kontakt zur Realität liefert neue Daten. Ob sich eine Einsicht ausgewirkt hat, zeigt das Verhalten beim nächsten Mal.",
   "deutung": "Bei konkurrierenden Erklärungen zeigen, welche Beobachtung sie unterscheiden könnte.",
   "blog": [
     "2025-03-06 Evolution.md",
     "2026-11-19 Denken braucht neue Daten.md",
-    "2026-12-10 Einsicht verändert noch keine Gewichte.md"
+    "2026-12-10 Einsicht verändert noch keine Gewichte.md",
+    "2026-02-02 Biologische Relativität.md",
+    "2026-10-27 Einfachheit ist die Spur des Verstehens.md"
   ],
   "verweise": {
     "erfolg": "Ein Versuch darf die Richtung verändern",
@@ -27,6 +35,17 @@
   },
   "modell": [
     "evolution",
-    "spiel"
-  ]
+    "spiel",
+    "fraktal"
+  ],
+  "modellbegriffe": {
+    "fraktal": [
+      "Generatorfunktion",
+      "Generator",
+      "Erbse",
+      "Prinzessin",
+      "fraktal",
+      "Muster"
+    ]
+  }
 }

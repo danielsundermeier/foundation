@@ -1,7 +1,7 @@
 {
   "id": "macht",
   "stand": "2026-12-12",
-  "herkunft": "Archivlektüre vom 12. Dezember 2026. Textspuren, keine bestätigte Biografie.",
+  "herkunft": "Archivlektüre vom 12. Dezember 2026. Textspuren, keine bestätigte Biografie. · Gespräch vom 12. Dezember 2026 zu fünf Fragen",
   "begriffe": [
     "Macht",
     "Ausstieg",
@@ -15,7 +15,13 @@
     "Gemeingut",
     "Exit",
     "Kontrolle",
-    "Souveränität"
+    "Souveränität",
+    "Städte",
+    "Stadt",
+    "Selbstorganisation",
+    "Füßen",
+    "abstimmen",
+    "Identität"
   ],
   "textspur": "Finanzielle Unabhängigkeit, ein Moment vor einer Reaktion und ein bezahlbarer Ausstieg sind verschiedene Formen der Wahl. Ein Buch des Lebens kann Abhängigkeit schaffen.",
   "deutung": "Wer kann nein sagen, ohne zugleich Zugehörigkeit, Versorgung oder Erinnerung zu verlieren?",
@@ -27,7 +33,8 @@
     "2026-09-30 Keine Einheit darf alternativlos werden.md",
     "2026-10-12 Macht braucht offene Ausgaenge.md",
     "2026-10-28 Ein Exit ins Gemeingut.md",
-    "2026-11-30 Acht Milliarden Bücher des Lebens.md"
+    "2026-11-30 Acht Milliarden Bücher des Lebens.md",
+    "2026-01-19 Goldene Gans.md"
   ],
   "verweise": {
     "architekt": "Wann entfällt die Abhängigkeit?",
@@ -37,5 +44,16 @@
     "freiheit",
     "macht",
     "sicherheit"
-  ]
+  ],
+  "daniel": "Viele kleine Städte mit eigener Identität erlauben Selbstorganisation. Wo Bedürfnisse auseinandergehen, können Menschen mit den Füßen abstimmen.",
+  "modellbegriffe": {
+    "macht": [
+      "Städte",
+      "Stadt",
+      "Selbstorganisation",
+      "Füßen",
+      "abstimmen",
+      "Identität"
+    ]
+  }
 }

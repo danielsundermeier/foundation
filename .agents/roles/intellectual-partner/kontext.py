@@ -35,6 +35,9 @@ def check(nodes, blog):
             if target not in nodes or not reason:
                 raise ValueError(f"{key}: ungültiger Verweis auf {target}")
         model = blog.parent / "weltmodell" / "modell"
+        for target, tags in node.get("modellbegriffe", {}).items():
+            if target not in node.get("modell", []) or not tags or not set(tags) <= set(node["begriffe"]):
+                raise ValueError(f"{key}: ungültige Modellbegriffe für {target}")
         if model.is_dir():
             for target in node.get("modell", []):
                 if not (model / (target + ".json")).is_file():
@@ -64,7 +67,7 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("query", nargs="*")
     parser.add_argument("--limit", type=int, default=1)
-    parser.add_argument("--mit-modell", action="store_true", help="Ersten Modellbezug pro Treffer laden")
+    parser.add_argument("--mit-modell", action="store_true", help="Passenden Modellbezug pro Treffer laden")
     parser.add_argument("--check", action="store_true")
     args = parser.parse_args()
     if args.limit < 1:
@@ -78,7 +81,9 @@ if __name__ == "__main__":
         if args.mit_modell and args.query:
             for node in result:
                 if node.get("modell"):
-                    key = node["modell"][0]
+                    terms = words(" ".join(args.query))
+                    key = next((target for target, tags in node.get("modellbegriffe", {}).items()
+                                if terms & words(" ".join(tags))), node["modell"][0])
                     file = BLOG.parent / "weltmodell" / "modell" / (key + ".json")
                     if file.is_file():
                         node["modellkontext"] = json.loads(file.read_text(encoding="utf-8"))

@@ -1,7 +1,7 @@
 {
   "id": "offene-tuer",
   "stand": "2026-12-12",
-  "herkunft": "Archivlektüre vom 12. Dezember 2026. Textspuren, keine bestätigte Biografie.",
+  "herkunft": "Archivlektüre vom 12. Dezember 2026. Textspuren, keine bestätigte Biografie. · Gespräch vom 12. Dezember 2026 zu fünf Fragen",
   "begriffe": [
     "Treffpunkt",
     "Zimmer",
@@ -16,7 +16,10 @@
     "Sonntag",
     "Handball",
     "Wesentliche",
-    "Gastgeber"
+    "Gastgeber",
+    "Fluss",
+    "Treibenlassen",
+    "Automatisieren"
   ],
   "textspur": "In Zusammenführen stehen Automatisierung und das offene Haus bereits im selben Text. Erst zusammenkommen, dann entscheiden, was man tut. Freunde waren teils auch ohne den Gastgeber da. Der spätere Entwurf lässt die Gemeinschaft vor dem Gebäude beginnen.",
   "deutung": "Der Zusammenhang ist schon angelegt. Eine neue Spur ist, woran sich erkennen lässt, ob der Ort auch ohne ständige Organisation des Gastgebers lebt. Nicht als neue Entdeckung der KI ausgeben.",
@@ -26,7 +29,9 @@
     "2025-02-20 Zusammenführen.md",
     "2025-12-14 Lagerfeuer.md",
     "2026-02-04 Das Wohnzimmer unserer Gesellschaft.md",
-    "2026-11-17 Die Orte kommen zum Schluss.md"
+    "2026-11-17 Die Orte kommen zum Schluss.md",
+    "2022-10-30 Flow.md",
+    "2025-03-06 Evolution.md"
   ],
   "verweise": {
     "architekt": "Wann kann der Gastgeber fehlen?",
@@ -36,5 +41,14 @@
   "modell": [
     "beziehung",
     "gestaltung"
-  ]
+  ],
+  "daniel": "Daniel möchte niemandem vorschreiben, welche Tätigkeiten bleiben sollen. Im Fluss des Lebens wahrnehmen, was gerade passt. Auch der Wunsch, einen Plan zu erfüllen, kann die Wahrnehmung verzerren.",
+  "modellbegriffe": {
+    "gestaltung": [
+      "Fluss",
+      "Treibenlassen",
+      "Automatisieren",
+      "Automatisierung"
+    ]
+  }
 }

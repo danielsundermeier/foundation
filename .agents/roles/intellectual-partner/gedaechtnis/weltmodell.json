@@ -1,7 +1,7 @@
 {
   "id": "weltmodell",
   "stand": "2026-12-12",
-  "herkunft": "Gespräch zum Intellectual Partner, Klärung zum Zweck des Weltmodells",
+  "herkunft": "Gespräch zum Intellectual Partner, Klärung zum Zweck des Weltmodells · Gespräch vom 12. Dezember 2026 zu fünf Fragen",
   "begriffe": [
     "Weltmodell",
     "Philosophie",
@@ -10,13 +10,20 @@
     "Eudaimonica",
     "Medien",
     "Wahrheit",
-    "Buch"
+    "Buch",
+    "Perspektive",
+    "Perspektiven",
+    "Teilwahrheit",
+    "Elefant",
+    "Blinder",
+    "Fleck"
   ],
-  "daniel": "Das Weltmodell soll der gemeinsame Ort für die aktuelle Philosophie sein. Daraus sollen unter anderem die Bücher vervollständigt werden. Auch der Influencer, Texte, Tweets, Videos, Bilder und Spiele können darauf aufbauen.",
+  "daniel": "Das Weltmodell soll der gemeinsame Ort für die aktuelle Philosophie sein. Daraus sollen unter anderem die Bücher vervollständigt werden. Auch der Influencer, Texte, Tweets, Videos, Bilder und Spiele können darauf aufbauen. Jeder trägt für Daniel einen Teil der Wahrheit. Wahrnehmen, experimentieren, lernen und Erfahrungen austauschen hält das gemeinsame Weltmodell veränderbar.",
   "korrektur": "Das Rollenverzeichnis erinnert an diese Absicht. Es ist kein kanonisches Weltmodell für alle Medien.",
   "deutung": "Das Holon weltmodell ist zuständig. Die ersten Anwendungen sind Buchproben für Play, Multiplayer und Worldbuilding. Ihre Übertragbarkeit bleibt prüfbar.",
   "blog": [
-    "2025-04-06 Eudaimonium.md"
+    "2025-04-06 Eudaimonium.md",
+    "2025-03-27 Blinder Fleck.md"
   ],
   "verweise": {
     "creator": "Nutzt das Modell als eine von mehreren Ausdrucksformen",

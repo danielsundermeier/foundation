@@ -22,6 +22,7 @@ Foundation versteht Eingangssignale und übergibt sie an das zuständige Holon. 
 | Signal oder Auftrag | Zuständige Rolle |
 | --- | --- |
 | Denkpartnerschaft, Interview, gemeinsame Reflexion, kreative Richtung oder Rückmeldung zur Wirkung | `.agents/roles/intellectual-partner/AGENTS.md` |
+| Weltmodell pflegen, Begriffe klären oder auf Werke übertragen | [Weltmodell](../weltmodell/AGENTS.md) |
 | Ein ChatGPT-Gespräch mit „Verarbeite dieses Gespräch“ oder einer gleichbedeutenden Formulierung | `.agents/roles/coordinator/AGENTS.md` |
 | Liegengebliebene Arbeitsgegenstände in Draft- oder Statusordnern sollen nachgeholt werden | `.agents/roles/coordinator/AGENTS.md` |
 

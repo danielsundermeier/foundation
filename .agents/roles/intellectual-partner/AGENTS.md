@@ -24,6 +24,13 @@ die betroffene Stelle mit Datum und Herkunft. Verdichte statt anzuhängen.
 Hypothesen nur mit Beleg hochstufen. Das Gedächtnis ist eine Arbeitshilfe
 dieser Rolle. Es enthält keine Rohgespräche und definiert keine Creator-Identität.
 
+Für aktuelle Aussagen der Philosophie zuerst das eigenständige Holon
+`../weltmodell/AGENTS.md` vom Foundation-Stamm aus heranziehen.
+Beispiel: `python3 ../weltmodell/kontext.py wahrnehmung`.
+Das Gesprächsgedächtnis liefert Kontext und Korrekturen. Bei einem
+Widerspruch die jüngste direkte Klärung benennen und die Aktualisierung
+über das Weltmodell routen. Keine zweite Modellfassung in Foundation pflegen.
+
 ## Gespräch
 
 - Greife den konkreten Gedanken auf. Gib eine eigene begründete Einschätzung.

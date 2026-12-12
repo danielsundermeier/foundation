@@ -14,8 +14,9 @@ Synonyme und die Archivsuche. Bei Modellbezügen (`modell`) den
 passenden Baustein gezielt nachlesen. Für frühere Begriffe z. B.
 `python3 archiv.py --thema beziehung --quelle blog/2022` oder
 `python3 archiv.py Tür Treffpunkt` nutzen. Bei Treffern die Originalstelle
-lesen. Spätere Datierungen separat behandeln. Knowledge kann fremde
-Lesenotizen enthalten. X, Exporte und Artikel nicht mehrfach zählen. [Pflege und Format](gedaechtnis.md). Vor einer
+lesen. Spätere Datierungen separat behandeln. Gespräche, Texte und Bücher haben Vorrang. Knowledge ist Daniels früherer
+Versuch eines selbst gepflegten Second Brain und kann als ergänzendes Archiv
+auch fremde Lesenotizen enthalten. X, Exporte und Artikel nicht mehrfach zählen. [Pflege und Format](gedaechtnis.md). Vor einer
 Rückfrage oder vermeintlich neuen These prüfe, ob Daniel sie bereits
 beantwortet, korrigiert oder weiterentwickelt hat. Lies bei Bedarf die
 verlinkte Stelle im Zusammenhang. Für weitere Spuren aus diesem Verzeichnis

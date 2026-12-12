@@ -1,0 +1,60 @@
+{
+  "id": "intelligenz",
+  "stand": "2026-12-12",
+  "herkunft": "Gespräch vom 12. Dezember 2026 und Texte zu Intelligenz und Teilnahme",
+  "begriffe": [
+    "Intelligenz",
+    "Frage",
+    "Fragen",
+    "Lösungskraft",
+    "Langeweile",
+    "Ablenkung",
+    "YouTube",
+    "Sicherheitsnetz",
+    "Teilhabe",
+    "Jobs",
+    "Potenzial",
+    "Menschheit",
+    "Biologie"
+  ],
+  "korrektur": "Bei freier Kapazität keine Verwertungspflicht unterstellen. Daniel will automatisierbare Aufgaben abgeben und mehr Menschen ermöglichen, ihren Interessen zu folgen.",
+  "textspur": "Im Sommer führte eine Situation zur nächsten. In der Wohnung liefert YouTube das nächste Signal. Im Zoowärter steht die eigene Wirksamkeit auf dem Spiel.",
+  "deutung": "Bei der nächsten Aufgabe prüfen, ob eine bessere Frage den Blick auf eine veränderbare Bedingung lenkt.",
+  "blog": [
+    "2025-12-31 Der Zoowärter.md",
+    "2026-11-05 Denken war nie alles.md",
+    "2026-11-12 Die Kunst liegt vor der Loesung.md",
+    "2026-12-07 Wenn der Raum keine Handlung anbietet.md",
+    "2026-12-08 Vielleicht ist das schwierige Problem das falsche Spiel.md"
+  ],
+  "verweise": {
+    "sommer": "Übergänge im Alltag",
+    "passung": "Kapazität in allen Lebensbereichen",
+    "offene-tuer": "Automatisierung und Begegnung"
+  },
+  "modell": [
+    "intelligenz",
+    "spiel",
+    "sicherheit",
+    "gestaltung",
+    "koerper"
+  ],
+  "modellbegriffe": {
+    "spiel": [
+      "Langeweile",
+      "Ablenkung",
+      "YouTube"
+    ],
+    "sicherheit": [
+      "Sicherheitsnetz",
+      "Teilhabe",
+      "Menschheit"
+    ],
+    "gestaltung": [
+      "Jobs"
+    ],
+    "koerper": [
+      "Biologie"
+    ]
+  }
+}

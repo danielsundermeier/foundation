@@ -1,0 +1,41 @@
+{
+  "id": "macht",
+  "stand": "2026-12-12",
+  "herkunft": "Archivlektüre vom 12. Dezember 2026. Textspuren, keine bestätigte Biografie.",
+  "begriffe": [
+    "Macht",
+    "Ausstieg",
+    "Ausgänge",
+    "Freiheit",
+    "Sicherheit",
+    "Grundversorgung",
+    "Wahl",
+    "Alternativen",
+    "Unabhängigkeit",
+    "Gemeingut",
+    "Exit",
+    "Kontrolle",
+    "Souveränität"
+  ],
+  "textspur": "Finanzielle Unabhängigkeit, ein Moment vor einer Reaktion und ein bezahlbarer Ausstieg sind verschiedene Formen der Wahl. Ein Buch des Lebens kann Abhängigkeit schaffen.",
+  "deutung": "Wer kann nein sagen, ohne zugleich Zugehörigkeit, Versorgung oder Erinnerung zu verlieren?",
+  "blog": [
+    "2022-02-16 Unabhaengigkeit.md",
+    "2022-07-24 Unabhängigkeit.md",
+    "2025-10-12 Freier Wille.md",
+    "2026-09-04 Was von einer Beziehung bleibt.md",
+    "2026-09-30 Keine Einheit darf alternativlos werden.md",
+    "2026-10-12 Macht braucht offene Ausgaenge.md",
+    "2026-10-28 Ein Exit ins Gemeingut.md",
+    "2026-11-30 Acht Milliarden Bücher des Lebens.md"
+  ],
+  "verweise": {
+    "architekt": "Wann entfällt die Abhängigkeit?",
+    "weltmodell": "Wer bleibt Verwalter?"
+  },
+  "modell": [
+    "freiheit",
+    "macht",
+    "sicherheit"
+  ]
+}

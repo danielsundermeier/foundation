@@ -15,10 +15,19 @@
   "daniel": "Das Weltmodell soll der gemeinsame Ort für die aktuelle Philosophie sein. Daraus sollen unter anderem die Bücher vervollständigt werden. Auch der Influencer, Texte, Tweets, Videos, Bilder und Spiele können darauf aufbauen.",
   "korrektur": "Das Rollenverzeichnis erinnert an diese Absicht. Es ist kein kanonisches Weltmodell für alle Medien.",
   "deutung": "Das Holon weltmodell ist zuständig. Die ersten Anwendungen sind Buchproben für Play, Multiplayer und Worldbuilding. Ihre Übertragbarkeit bleibt prüfbar.",
-  "blog": [],
+  "blog": [
+    "2025-04-06 Eudaimonium.md"
+  ],
   "verweise": {
     "creator": "Nutzt das Modell als eine von mehreren Ausdrucksformen",
     "wahrnehmung": "Erster Prüffall für die Bücher",
-    "evolution": "Eine Aussage an mehreren Anwendungen erproben"
-  }
+    "evolution": "Eine Aussage an mehreren Anwendungen erproben",
+    "kooperation": "Wozu gemeinsam lernen?",
+    "architekt": "Was trägt uns?"
+  },
+  "modell": [
+    "buch-des-lebens",
+    "realitaet"
+  ],
+  "textspur": " Im April 2025 bereits gewünscht: Ein System, das im Gespräch gepflegt wird, auch wenn wenig Kraft zur Pflege bleibt."
 }

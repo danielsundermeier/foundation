@@ -1,0 +1,38 @@
+{
+  "id": "erzaehlen",
+  "stand": "2026-12-12",
+  "herkunft": "Archivlektüre vom 12. Dezember 2026. Textspuren, keine bestätigte Biografie.",
+  "begriffe": [
+    "Gespräch",
+    "Erzählen",
+    "Erklären",
+    "Fehler",
+    "Programmieren",
+    "Perspektivwechsel",
+    "Dialog",
+    "Erinnern",
+    "Interview",
+    "Gummiente",
+    "Weser",
+    "Fahrrad",
+    "Radfahren"
+  ],
+  "textspur": "Beim Erklären können Lücken sichtbar werden, bevor das Gegenüber eine Lösung hat. Die auf den 22. Dezember datierte Fassung verbindet das mit Programmieren und Radfahren. Vorabtext, keine belegte spätere Erfahrung.",
+  "deutung": "Bei einer offenen Erzählung nicht sofort eine Theorie oder Aufgabe liefern. Eine genaue Rückgabe kann für diesen Moment ausreichen.",
+  "blog": [
+    "2022-07-08 Kommunikation.md",
+    "2023-02-12 Diskussionen.md",
+    "2025-03-27 Blinder Fleck.md",
+    "2026-08-03 Das Bewusstsein meiner Philosophie.md",
+    "2026-11-05 Denken war nie alles.md",
+    "2026-12-22 Die Geschichte, die ich erst beim Erzählen verstehe.md"
+  ],
+  "verweise": {
+    "creator": "Zweite Perspektive",
+    "sommer": "Sprechen beim Fahren"
+  },
+  "modell": [
+    "lernen",
+    "creator"
+  ]
+}

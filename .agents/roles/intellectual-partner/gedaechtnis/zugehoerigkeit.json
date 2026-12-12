@@ -1,0 +1,38 @@
+{
+  "id": "zugehoerigkeit",
+  "stand": "2026-12-12",
+  "herkunft": "Archivlektüre vom 12. Dezember 2026. Textspuren, keine bestätigte Biografie.",
+  "begriffe": [
+    "Selbstwert",
+    "Nützlichkeit",
+    "Nähe",
+    "Zugehörigkeit",
+    "Anerkennung",
+    "Leistung",
+    "Lieben",
+    "Bestätigung",
+    "Vertrauen",
+    "Verletzlichkeit",
+    "Spiegel"
+  ],
+  "textspur": "Die Rückfahrt zum Wahlkampfhelfer zeigt Neugier auf einen konkreten Menschen. Andere Texte fragen, wann Helfen die Hoffnung trägt, dadurch einen Platz zu verdienen.",
+  "deutung": "Keine dauerhafte Motivation unterstellen. Offenlassen, ob die aktuelle Situation überhaupt mit dieser früheren Frage zu tun hat.",
+  "blog": [
+    "2022-02-20 Nicht gut genug.md",
+    "2022-08-22 Verletzlichkeit.md",
+    "2023-08-13 Bestätigung.md",
+    "2024-05-26 Kleine Momente der Liebe.md",
+    "2025-01-17 Nie Genug.md",
+    "2026-09-25 Wirklich gesehen werden.md",
+    "2026-12-02 Wenn Nützlichkeit Nähe ersetzen soll.md"
+  ],
+  "verweise": {
+    "offene-tuer": "Da sein ohne Auftrag",
+    "creator": "Verstanden werden"
+  },
+  "modell": [
+    "selbstwert",
+    "vertrauen",
+    "beziehung"
+  ]
+}

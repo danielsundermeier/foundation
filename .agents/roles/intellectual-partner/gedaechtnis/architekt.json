@@ -1,0 +1,41 @@
+{
+  "id": "architekt",
+  "stand": "2026-12-12",
+  "herkunft": "Archivlektüre vom 12. Dezember 2026. Textspuren, keine bestätigte Biografie.",
+  "begriffe": [
+    "Architekt",
+    "Eudaimonium",
+    "Stipendien",
+    "Stipendiat",
+    "Stiftung",
+    "Infrastruktur",
+    "Finanzierung",
+    "Eudaimonica",
+    "Cardmonitor",
+    "Stipendium",
+    "Eudaimonia-Architekt"
+  ],
+  "textspur": "Vom Ort zu Hause über die Stipendienidee und Software für schlechte Tage bis zum ersten eigenen Versuch. Die spätere Frage nach einer zweiten Person prüft die Übertragbarkeit. Die Texte belegen keine gegründete Stiftung.",
+  "deutung": "Daniel hat im Gespräch das Erfolgskriterium ausdrücklich genannt. Der Architekt wird entbehrlich. Prüfe, welche Entscheidungen ohne ihn gelingen und welche Pflege weiterhin jemanden braucht.",
+  "blog": [
+    "2022-03-23 Ort der Persönlichkeitsentwicklung.md",
+    "2022-07-09 Stipendien.md",
+    "2022-10-29 Erster Kunde.md",
+    "2024-06-24 Eudaimonia Architekt.md",
+    "2025-04-06 Eudaimonium.md",
+    "2026-08-05 Der wandernde Eudaimonia-Architekt.md",
+    "2026-08-28 Stipendiat Nummer eins.md",
+    "2026-10-14 Eine gute Umgebung macht sich entbehrlich.md",
+    "2026-11-17 Die Orte kommen zum Schluss.md"
+  ],
+  "verweise": {
+    "offene-tuer": "Ein früher Prüfstein",
+    "macht": "Reale Alternativen",
+    "weltmodell": "Gemeinsame Quelle"
+  },
+  "modell": [
+    "infrastruktur",
+    "eudaimonium",
+    "versorgung"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "offene-tuer",
+  "stand": "2026-12-12",
+  "herkunft": "Archivlektüre vom 12. Dezember 2026. Textspuren, keine bestätigte Biografie.",
+  "begriffe": [
+    "Treffpunkt",
+    "Zimmer",
+    "Zuhause",
+    "Wohnzimmer",
+    "Haus",
+    "Gemeinschaft",
+    "Automatisierung",
+    "Freunde",
+    "Einsamkeit",
+    "Begegnung",
+    "Sonntag",
+    "Handball",
+    "Wesentliche",
+    "Gastgeber"
+  ],
+  "textspur": "In Zusammenführen stehen Automatisierung und das offene Haus bereits im selben Text. Erst zusammenkommen, dann entscheiden, was man tut. Freunde waren teils auch ohne den Gastgeber da. Der spätere Entwurf lässt die Gemeinschaft vor dem Gebäude beginnen.",
+  "deutung": "Der Zusammenhang ist schon angelegt. Eine neue Spur ist, woran sich erkennen lässt, ob der Ort auch ohne ständige Organisation des Gastgebers lebt. Nicht als neue Entdeckung der KI ausgeben.",
+  "blog": [
+    "2022-01-13 Ziele 2027 Familie und Freunde.md",
+    "2022-06-02 Wohngemeinschaft.md",
+    "2025-02-20 Zusammenführen.md",
+    "2025-12-14 Lagerfeuer.md",
+    "2026-02-04 Das Wohnzimmer unserer Gesellschaft.md",
+    "2026-11-17 Die Orte kommen zum Schluss.md"
+  ],
+  "verweise": {
+    "architekt": "Wann kann der Gastgeber fehlen?",
+    "zugehoerigkeit": "Was muss jemand mitbringen?",
+    "sommer": "Welche Übergänge geschehen von selbst?"
+  },
+  "modell": [
+    "beziehung",
+    "gestaltung"
+  ]
+}

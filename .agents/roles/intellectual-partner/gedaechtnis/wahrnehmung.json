@@ -10,7 +10,9 @@
     "Impuls",
     "Glaubenssätze",
     "Wünsche",
-    "Fokus"
+    "Fokus",
+    "müde",
+    "erschöpft"
   ],
   "daniel": "Die Kunst besteht darin, wahrzunehmen, was unter den tatsächlichen Umständen gerade wichtig ist. Ängste und selbst erwünschte Ziele können den Blick verzerren. Wer müde ist, kann trotz Arbeitslust Schlaf brauchen.",
   "textspur": "Erwartungen färben das Urteil. Ein Gefühl liefert einen Hinweis, der sich prüfen lässt.",
@@ -21,6 +23,11 @@
   "verweise": {
     "arete": "Gehört zum Schließen der Lücke",
     "rhythmus": "Welche Bedingungen erleichtern das Erkennen?",
-    "erfolg": "Auch das Ziel kann sich ändern"
-  }
+    "erfolg": "Auch das Ziel kann sich ändern",
+    "erzaehlen": "Erkennen im Gespräch"
+  },
+  "modell": [
+    "wahrnehmung",
+    "signal"
+  ]
 }

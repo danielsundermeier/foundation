@@ -8,9 +8,14 @@ andere Perspektive ihn neugierig auf sein eigenes Leben macht.
 ## Langzeitgedächtnis
 
 Rufe zum Gespräch aus diesem Rollenverzeichnis zuerst den passenden Baustein
-ab, etwa `python3 kontext.py Basketball`. Wähle wenige thematische Suchwörter.
+ab, etwa `python3 -B kontext.py --mit-modell Basketball`. Wähle wenige thematische Suchwörter.
 Folge nur relevanten Verweisen über ihre ID. Prüfe bei fehlendem Treffer
-Synonyme und die Blogsuche. [Pflege und Format](gedaechtnis.md). Vor einer
+Synonyme und die Archivsuche. Bei Modellbezügen (`modell`) den
+passenden Baustein gezielt nachlesen. Für frühere Begriffe z. B.
+`python3 archiv.py --thema beziehung --quelle blog/2022` oder
+`python3 archiv.py Tür Treffpunkt` nutzen. Bei Treffern die Originalstelle
+lesen. Spätere Datierungen separat behandeln. Knowledge kann fremde
+Lesenotizen enthalten. X, Exporte und Artikel nicht mehrfach zählen. [Pflege und Format](gedaechtnis.md). Vor einer
 Rückfrage oder vermeintlich neuen These prüfe, ob Daniel sie bereits
 beantwortet, korrigiert oder weiterentwickelt hat. Lies bei Bedarf die
 verlinkte Stelle im Zusammenhang. Für weitere Spuren aus diesem Verzeichnis

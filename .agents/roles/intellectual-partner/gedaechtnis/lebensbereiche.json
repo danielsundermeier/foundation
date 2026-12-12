@@ -1,0 +1,37 @@
+{
+  "id": "lebensbereiche",
+  "stand": "2026-12-12",
+  "herkunft": "Archivlektüre vom 12. Dezember 2026. Textspuren, keine bestätigte Biografie.",
+  "begriffe": [
+    "Lebensbereiche",
+    "2027",
+    "Achtsamkeit",
+    "Ziele",
+    "Meisterwerke",
+    "Aufblühen",
+    "Ganzheit",
+    "Entwicklung",
+    "Selbstoptimierung",
+    "Optimierung"
+  ],
+  "textspur": "Die ersten Ziele nennen bereits Achtsamkeit, Emotionen/Perspektive, Erfahrungen, Familie und Freunde, Finanzen, Gesundheit, Karriere und Liebe. Mit sich im Reinen sein steht schon 2022 daneben. Auch der Versuch, über Öffentlichkeit Druck zu erzeugen, steht dort.",
+  "deutung": "Den Rückblick auf 2027 nicht auf erreichte Kennzahlen verengen. Die Rolle des Drucks hat sich verändert. Kein Schluss auf tatsächlich erreichte Ziele.",
+  "blog": [
+    "2022-01-11_Ziele-fuer-2027.md",
+    "2022-02-07 Erfolg als Nebenprodukt.md",
+    "2023-09-30 Tage als Meisterwerke.md",
+    "2024-12-03 Und statt Oder.md",
+    "2025-02-20 Zusammenführen.md",
+    "2025-06-01 Integration.md",
+    "2026-09-27 Wenn Energie nicht sofort wieder arbeiten muss.md"
+  ],
+  "verweise": {
+    "arete": "Gegenwärtige Möglichkeiten",
+    "passung": "Viele Lebensbereiche",
+    "erfolg": "Zielwahl"
+  },
+  "modell": [
+    "eudaimonia",
+    "ausrichtung"
+  ]
+}

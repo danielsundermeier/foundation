@@ -25,6 +25,10 @@
   ],
   "verweise": {
     "evolution": "Kleine Versuche prüfen auch die Wahl des Spiels",
-    "wahrnehmung": "Wie Wünsche die Wahl beeinflussen"
-  }
+    "wahrnehmung": "Wie Wünsche die Wahl beeinflussen",
+    "zugehoerigkeit": "Was geschieht, wenn ich nichts leiste?"
+  },
+  "modell": [
+    "ausrichtung"
+  ]
 }

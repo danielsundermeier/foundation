@@ -9,17 +9,25 @@
     "Spaziergänge",
     "Spaziergang",
     "Kälte",
-    "Umgebung"
+    "Umgebung",
+    "Bank",
+    "Pausen"
   ],
   "daniel": "Spaziergänge, Begegnungen, Training, Ernährung und produktive Arbeit kamen mit Freude zusammen. Daniel war auch traurig und mit sich im Reinen. Ziele rückten in den Hintergrund.",
-  "textspur": "Draußen führte eine Situation zur nächsten. Kälte, zähere Arbeit und mehr offene Entscheidungen daheim änderten die Bedingungen. Auch YouTube bietet eine mühelose Fortsetzung.",
+  "textspur": "Draußen führte eine Situation zur nächsten. Kälte, zähere Arbeit und mehr offene Entscheidungen daheim änderten die Bedingungen. Auch YouTube bietet eine mühelose Fortsetzung. Vorabtext vom 20. Dezember: Die Bank an der Weser macht einen Unterschied zwischen einer Pause während der Bewegung und einer eingeplanten Pause danach anschaulich.",
   "deutung": "Die Umgebung ist eine Spur. Ein einzelner Auslöser ist ungeklärt. Die Vermutung des Assistenten, der Wunsch nach Erhalt habe den Sommerzustand beendet, ist unbestätigt.",
   "blog": [
-    "2026-12-07 Wenn der Raum keine Handlung anbietet.md"
+    "2026-12-07 Wenn der Raum keine Handlung anbietet.md",
+    "2026-12-20 Was ich beim Radfahren vermisse.md"
   ],
   "verweise": {
     "rhythmus": "Wie sich Tätigkeiten verbinden",
     "arete": "Zufriedenheit trotz Traurigkeit",
-    "passung": "Warum das Zusammenspiel der Lebensbereiche zählt"
-  }
+    "passung": "Warum das Zusammenspiel der Lebensbereiche zählt",
+    "offene-tuer": "Gelegenheit vor Absicht"
+  },
+  "modell": [
+    "rhythmus",
+    "gleichgewicht"
+  ]
 }

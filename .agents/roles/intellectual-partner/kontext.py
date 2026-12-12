@@ -3,15 +3,15 @@ import argparse
 import json
 from pathlib import Path
 import re
-import unicodedata
+
+from archiv import norm
 
 ROOT = Path(__file__).resolve().parent
 BLOG = ROOT.parents[3] / "blog"
 
 
 def words(value):
-    text = unicodedata.normalize("NFD", value.casefold())
-    return set(re.findall(r"\w+", "".join(c for c in text if not unicodedata.combining(c))))
+    return set(re.findall(r"\w+", norm(value)))
 
 
 def load(folder):
@@ -34,6 +34,11 @@ def check(nodes, blog):
         for target, reason in node["verweise"].items():
             if target not in nodes or not reason:
                 raise ValueError(f"{key}: ungültiger Verweis auf {target}")
+        model = blog.parent / "weltmodell" / "modell"
+        if model.is_dir():
+            for target in node.get("modell", []):
+                if not (model / (target + ".json")).is_file():
+                    raise ValueError(f"{key}: Modell fehlt: {target}")
         for name in node["blog"]:
             if Path(name).name != name or not (blog / name).is_file():
                 raise ValueError(f"{key}: Quelle fehlt: {name}")
@@ -46,7 +51,9 @@ def select(nodes, query, limit):
         tags = words(" ".join(node["begriffe"]))
         body = words(" ".join(node.get(f, "") for f in
                              ("daniel", "korrektur", "textspur", "deutung", "hypothese")))
-        score = (words(key) == terms, len(tags & terms), len({t for t in body & terms if len(t) >= 6}))
+        score = (words(key) == terms, len(tags & terms),
+                 bool(tags & terms and node.get("korrektur")),
+                 len({t for t in body & terms if len(t) >= 6}))
         if any(score):
             scores[key] = score
     ranked = sorted(scores, key=scores.get, reverse=True)
@@ -57,6 +64,7 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("query", nargs="*")
     parser.add_argument("--limit", type=int, default=1)
+    parser.add_argument("--mit-modell", action="store_true", help="Ersten Modellbezug pro Treffer laden")
     parser.add_argument("--check", action="store_true")
     args = parser.parse_args()
     if args.limit < 1:
@@ -67,4 +75,13 @@ if __name__ == "__main__":
         print(f"{len(nodes)} Bausteine geprüft")
     else:
         result = select(nodes, " ".join(args.query), args.limit) if args.query else list(nodes)
+        if args.mit_modell and args.query:
+            for node in result:
+                if node.get("modell"):
+                    key = node["modell"][0]
+                    file = BLOG.parent / "weltmodell" / "modell" / (key + ".json")
+                    if file.is_file():
+                        node["modellkontext"] = json.loads(file.read_text(encoding="utf-8"))
+                    else:
+                        node["hinweis"] = f"Modell fehlt: {key}"
         print(json.dumps(result, ensure_ascii=False, indent=2))

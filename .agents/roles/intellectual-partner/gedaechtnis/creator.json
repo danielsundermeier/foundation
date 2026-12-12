@@ -16,11 +16,16 @@
   "daniel": "Der Creator darf dieselben Ereignisse anders sehen, scheitern und gewöhnliche Tage erleben. Daniel kann ihm voraus sein. Videos und LifeOS waren Zukunftsideen.",
   "hypothese": "Die erneute Betrachtung einer Programmierentscheidung könnte neue Lösungen sichtbar machen. Der Kiosk ist ein möglicher Testfall. Wirkung offen.",
   "blog": [
-    "2026-12-11 Wenn der Code die Architektur noch nicht kennt.md"
+    "2026-12-11 Wenn der Code die Architektur noch nicht kennt.md",
+    "2026-08-03 Das Bewusstsein meiner Philosophie.md"
   ],
   "verweise": {
     "evolution": "Einen kleinen Test auswählen",
     "wahrnehmung": "Eine andere Lesart derselben Situation",
-    "weltmodell": "Gemeinsame Grundlage für den Creator und die Bücher"
-  }
+    "weltmodell": "Gemeinsame Grundlage für den Creator und die Bücher",
+    "erzaehlen": "Woher kommt der neue Gedanke?"
+  },
+  "modell": [
+    "creator"
+  ]
 }

@@ -22,6 +22,11 @@
   ],
   "verweise": {
     "erfolg": "Ein Versuch darf die Richtung verändern",
-    "creator": "Neue Perspektiven ausprobieren"
-  }
+    "creator": "Neue Perspektiven ausprobieren",
+    "kirschbaum": "Der Boden verändert sich"
+  },
+  "modell": [
+    "evolution",
+    "spiel"
+  ]
 }

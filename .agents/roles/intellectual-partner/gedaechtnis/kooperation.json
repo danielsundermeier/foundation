@@ -1,0 +1,43 @@
+{
+  "id": "kooperation",
+  "stand": "2026-12-12",
+  "herkunft": "Archivlektüre vom 12. Dezember 2026. Textspuren, keine bestätigte Biografie.",
+  "begriffe": [
+    "Menschheit",
+    "Kathedrale",
+    "Mondlandung",
+    "Krieg",
+    "Kooperation",
+    "Zivilisation",
+    "Spielwelt",
+    "Worldbuilding",
+    "Multiplayer",
+    "Rechenzentrum",
+    "Stadt",
+    "Städtisch",
+    "Holon",
+    "Holons",
+    "Äquivalent"
+  ],
+  "textspur": "Die Frage nach einem gemeinsamen Vorhaben ist älter als die Idee eines geteilten Weltmodells. Ein Weltmodell als gemeinsame Aufgabe ist ein Vorschlag. Das Rechenzentrum jeder Stadt und der genaue Standort sind unterscheidbar.",
+  "deutung": "Ein gemeinsames Vorhaben muss lokalen Widerspruch zulassen, wenn es von Unterschieden lernen soll.",
+  "blog": [
+    "2022-05-07 Ziel für die Menschheit.md",
+    "2025-09-07 Evolutionärer Sinn.md",
+    "2026-02-03 Ein moralisches Äquivalent zum Krieg.md",
+    "2026-02-12 Energieüberfluss.md",
+    "2026-04-19 Eudaimonica – Regel 6.md",
+    "2026-10-16 Evolution statt Utopia.md",
+    "2026-11-30 Acht Milliarden Bücher des Lebens.md"
+  ],
+  "verweise": {
+    "macht": "Wer darf sich entziehen?",
+    "kirschbaum": "Wechselwirkung über Ebenen"
+  },
+  "modell": [
+    "gemeinsame-aufgabe",
+    "global-lokal",
+    "rechenzentrum",
+    "holon"
+  ]
+}

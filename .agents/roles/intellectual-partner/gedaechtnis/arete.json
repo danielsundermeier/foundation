@@ -23,6 +23,11 @@
   ],
   "verweise": {
     "wahrnehmung": "Erkennen, was der Moment erfordert",
-    "sommer": "Erlebtes Beispiel"
-  }
+    "sommer": "Erlebtes Beispiel",
+    "lebensbereiche": "Acht Bereiche und ihre Passung"
+  },
+  "modell": [
+    "arete",
+    "eudaimonia"
+  ]
 }

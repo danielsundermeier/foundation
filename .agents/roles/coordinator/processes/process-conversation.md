@@ -26,7 +26,12 @@ Ein vollständiges ChatGPT-Gespräch ist im aktuellen Codex-Task referenziert.
     und nur relevante neue Erfahrung gegenstandsbezogen unter `../lernen/`
     festhalten.
 12. Bei Bedarf ergänzende historische Beobachtungen unter `../feedback/` festhalten.
-13. Die Ergebnisse oder konkreten Blocker aller Übergaben melden.
+13. Nach Abschluss der inhaltlichen Verarbeitung das referenzierte
+    ChatGPT-Ursprungsgespräch anhand seiner Gesprächs-ID archivieren und den
+    Erfolg prüfen. Ist eine vorgesehene inhaltliche Übergabe noch offen oder
+    blockiert, das Gespräch zur späteren Fortsetzung offen lassen. Steht nur
+    noch ein Git-Push aus, kann das Gespräch archiviert werden.
+14. Die Ergebnisse, den Archivstatus und konkrete Blocker melden.
 
 ## Grenzen
 

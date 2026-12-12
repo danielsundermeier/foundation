@@ -1,7 +1,7 @@
 {
   "id": "kooperation",
   "stand": "2026-12-12",
-  "herkunft": "Archivlektüre vom 12. Dezember 2026. Textspuren, keine bestätigte Biografie.",
+  "herkunft": "Archivlektüre vom 12. Dezember 2026. Textspuren, keine bestätigte Biografie. · Gespräch über Bücher auf jeder Ebene am 12. Dezember 2026",
   "begriffe": [
     "Menschheit",
     "Kathedrale",
@@ -17,7 +17,19 @@
     "Städtisch",
     "Holon",
     "Holons",
-    "Äquivalent"
+    "Äquivalent",
+    "Wettbewerb",
+    "Liebe",
+    "Dividende",
+    "Dividenden",
+    "Grundversorgung",
+    "Erwachsenwerden",
+    "grenzenlos",
+    "Diät",
+    "Bücher",
+    "Lebens",
+    "Ebenen",
+    "Regionen"
   ],
   "textspur": "Die Frage nach einem gemeinsamen Vorhaben ist älter als die Idee eines geteilten Weltmodells. Ein Weltmodell als gemeinsame Aufgabe ist ein Vorschlag. Das Rechenzentrum jeder Stadt und der genaue Standort sind unterscheidbar.",
   "deutung": "Ein gemeinsames Vorhaben muss lokalen Widerspruch zulassen, wenn es von Unterschieden lernen soll.",
@@ -38,6 +50,35 @@
     "gemeinsame-aufgabe",
     "global-lokal",
     "rechenzentrum",
-    "holon"
-  ]
+    "holon",
+    "versorgung",
+    "buch-des-lebens",
+    "spiel",
+    "intelligenz"
+  ],
+  "daniel": "Die Grundversorgung lässt uns einen Teil der Dividende nutzen. Wettbewerb der Liebe bedeutet, dass alle vom Erfolg eines anderen profitieren. Auch Städte, Regionen, Unternehmen und die Menschheit führen eigene Bücher des Lebens.",
+  "modellbegriffe": {
+    "global-lokal": [
+      "Wettbewerb",
+      "Liebe"
+    ],
+    "versorgung": [
+      "Dividende",
+      "Dividenden",
+      "Grundversorgung"
+    ],
+    "buch-des-lebens": [
+      "Bücher",
+      "Lebens",
+      "Ebenen",
+      "Regionen"
+    ],
+    "spiel": [
+      "Erwachsenwerden",
+      "grenzenlos"
+    ],
+    "intelligenz": [
+      "Diät"
+    ]
+  }
 }

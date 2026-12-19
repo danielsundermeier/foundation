@@ -1,7 +1,7 @@
 {
   "id": "wahrnehmung",
-  "stand": "2026-12-12",
-  "herkunft": "Gespräch zum Intellectual Partner, Dezember 2026",
+  "stand": "2026-12-19",
+  "herkunft": "Gespräch zum Intellectual Partner, Dezember 2026 · Korrektur im Gespräch über Grokking vom 19. Dezember 2026",
   "begriffe": [
     "Wahrnehmung",
     "Verzerrung",
@@ -12,13 +12,23 @@
     "Wünsche",
     "Fokus",
     "müde",
-    "erschöpft"
+    "erschöpft",
+    "Schalter",
+    "Light Mode",
+    "Dark Mode",
+    "Läuferin",
+    "Ziellinie"
   ],
   "daniel": "Die Kunst besteht darin, wahrzunehmen, was unter den tatsächlichen Umständen gerade wichtig ist. Ängste und selbst erwünschte Ziele können den Blick verzerren. Wer müde ist, kann trotz Arbeitslust Schlaf brauchen.",
   "textspur": "Erwartungen färben das Urteil. Ein Gefühl liefert einen Hinweis, der sich prüfen lässt.",
   "blog": [
     "2025-08-17 Verzerrung.md",
-    "2026-09-24 Ein Gefühl ist noch kein Urteil.md"
+    "2026-09-24 Ein Gefühl ist noch kein Urteil.md",
+    "2023-08-15 Weglaufen.md",
+    "2024-12- 10 Ergebnisse.md",
+    "2025-02-06 Druck.md",
+    "2025-07-13 Ausbrechen.md",
+    "2026-08-08 Was bleibt, wenn die Leistung verschwindet?.md"
   ],
   "verweise": {
     "arete": "Gehört zum Schließen der Lücke",
@@ -29,5 +39,6 @@
   "modell": [
     "wahrnehmung",
     "signal"
-  ]
+  ],
+  "korrektur": "19. Dezember 2026: Daniel verortet den Hebel im inneren Zustand. Wenn aus einer Möglichkeit ein Beweis des eigenen Ungenügens wird, arbeitet er weiter und verliert dabei Kapazität. Die offene Frage ist die Integration des bekannten Wechsels im Alltag."
 }

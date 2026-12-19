@@ -1,9 +1,10 @@
 {
   "id": "passung",
-  "stand": "2026-12-12",
-  "herkunft": "Daniel, Korrektur nach dem Terrassenbeispiel, 12. Dezember 2026",
+  "stand": "2026-12-19",
+  "herkunft": "Daniel, Korrektur nach dem Terrassenbeispiel am 12. und zur KI-Architektur am 19. Dezember 2026",
   "begriffe": [
     "Kapazität",
+    "Layer", "KI-Architektur", "Spezialisierung", "Neuronen",
     "Passung",
     "Schönheit",
     "Holons",
@@ -17,7 +18,7 @@
     "Generation",
     "Generationen"
   ],
-  "korrektur": "Der Assistent hat Kapazität wiederholt zu leistungsbezogen erklärt. Selbst den Nachmittag mit Freunden hat er durch einen künftigen Ertrag zu rechtfertigen versucht. Ein gutes Leben umfasst viele Bereiche. Beim nächsten Beispiel auf das Zusammenspiel und beide Richtungen achten.",
+  "korrektur": "Der Assistent hat Kapazität wiederholt zu leistungsbezogen erklärt. Selbst den Nachmittag mit Freunden hat er durch einen künftigen Ertrag zu rechtfertigen versucht. Ein gutes Leben umfasst viele Bereiche. Beim nächsten Beispiel auf das Zusammenspiel und beide Richtungen achten. Am 19. Dezember habe ich die bekannte doppelte Aufwärtsspirale bei KI übergangen. Bei Architekturfragen daran anknüpfen und prüfen, wie unter passenden Bedingungen eine spezialisierte Aufgabe an vielen Stellen nutzbar wird.",
   "textspur": "Im Holon Weltmodell die IDs kapazitaet, passung, doppelte-aufwaertsspirale, fraktal und schoenheit gezielt abrufen. Moment, Tag, Jahr und Generation sind Beispiele desselben Zyklus. Die Generation nicht erneut als neue Idee präsentieren.",
   "blog": [
     "2026-09-27 Wenn Energie nicht sofort wieder arbeiten muss.md",

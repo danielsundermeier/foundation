@@ -1,10 +1,11 @@
 {
   "id": "creator",
-  "stand": "2026-12-12",
+  "stand": "2026-12-20",
   "herkunft": "Gespräch zum Intellectual Partner, Dezember 2026",
   "begriffe": [
     "Creator",
     "Influencer",
+    "Hypersigil", "Buch des Lebens",
     "Zwift",
     "LifeOS",
     "Video",
@@ -13,6 +14,7 @@
     "Perspektive",
     "Gedächtnis"
   ],
+  "korrektur": "Im Gespräch über das Hypersigil am 20.12.2026 unterscheidet Daniel die Zeitrichtungen. Der Influencer ist die Zukunft, das Buch des Lebens die Vergangenheit.",
   "daniel": "Der Creator darf dieselben Ereignisse anders sehen, scheitern und gewöhnliche Tage erleben. Daniel kann ihm voraus sein. Videos und LifeOS waren Zukunftsideen.",
   "hypothese": "Die erneute Betrachtung einer Programmierentscheidung könnte neue Lösungen sichtbar machen. Der Kiosk ist ein möglicher Testfall. Wirkung offen.",
   "blog": [

@@ -1,7 +1,7 @@
 {
   "id": "kooperation",
-  "stand": "2026-12-14",
-  "herkunft": "Archivlektüre vom 12. Dezember 2026. Textspuren, keine bestätigte Biografie. · Gespräch über Bücher auf jeder Ebene am 12. Dezember 2026 · Korrektur zur Müllabholung am 14. Dezember 2026",
+  "stand": "2026-12-23",
+  "herkunft": "Archivlektüre vom 12. Dezember 2026. Textspuren, keine bestätigte Biografie. · Gespräch über Bücher auf jeder Ebene am 12. Dezember 2026 · Korrektur zur Müllabholung am 14. Dezember 2026 · Korrektur zum Rechenzentrum am 23. Dezember 2026",
   "begriffe": [
     "Menschheit",
     "Kathedrale",
@@ -23,7 +23,10 @@
     "Dividende",
     "Dividenden",
     "Grundversorgung",
-    "Müllabholung", "Open Source", "Deflation", "Transparenz",
+    "Müllabholung",
+    "Open Source",
+    "Deflation",
+    "Transparenz",
     "Erwachsenwerden",
     "grenzenlos",
     "Diät",
@@ -58,7 +61,7 @@
     "intelligenz"
   ],
   "daniel": "Die Grundversorgung lässt uns einen Teil der Dividende nutzen. Wettbewerb der Liebe bedeutet, dass alle vom Erfolg eines anderen profitieren. Auch Städte, Regionen, Unternehmen und die Menschheit führen eigene Bücher des Lebens.",
-  "korrektur": "14. Dezember 2026, Müllabholung: Die Frage nach Eigeninteresse oder Gewinnbeteiligung war zu eng. Eigene Probleme lösen, gemeinsam frei werdendes Geld neu einsetzen und am Verkauf einer Lösung verdienen können zusammenkommen. Auch Kauf oder Schenkung und spätere offene Nutzung mitdenken. Was als besondere Leistung beginnt, kann je nach Stadt zur Grundversorgung gehören.",
+  "korrektur": "14. Dezember 2026, Müllabholung: Die Frage nach Eigeninteresse oder Gewinnbeteiligung war zu eng. Eigene Probleme lösen, gemeinsam frei werdendes Geld neu einsetzen und am Verkauf einer Lösung verdienen können zusammenkommen. Auch Kauf oder Schenkung und spätere offene Nutzung mitdenken. Was als besondere Leistung beginnt, kann je nach Stadt zur Grundversorgung gehören. Am 23. Dezember stellte ich das Weltmodell als Nebenprodukt des Lebens erneut als Entdeckung vor. Daniel hat das als Ziel und Aufgabe der KIs längst erläutert. Beim Abruf von rechenzentrum die Position am Ende mitlesen und mit Acht Milliarden Bücher des Lebens verbinden.",
   "modellbegriffe": {
     "global-lokal": [
       "Wettbewerb",

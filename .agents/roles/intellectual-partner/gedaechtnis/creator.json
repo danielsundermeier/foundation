@@ -1,13 +1,16 @@
 {
   "id": "creator",
-  "stand": "2026-12-20",
-  "herkunft": "Gespräch zum Intellectual Partner, Dezember 2026",
+  "stand": "2026-12-23",
+  "herkunft": "Gespräche zum Intellectual Partner und am 23. Dezember 2026 zu ICM und LifeOS",
   "begriffe": [
     "Creator",
     "Influencer",
     "Hypersigil", "Buch des Lebens",
     "Zwift",
     "LifeOS",
+    "Life Assistant",
+    "ICM",
+    "Datenhoheit",
     "Video",
     "Kiosk",
     "Programmieren",
@@ -15,9 +18,11 @@
     "Gedächtnis"
   ],
   "korrektur": "Im Gespräch über das Hypersigil am 20.12.2026 unterscheidet Daniel die Zeitrichtungen. Der Influencer ist die Zukunft, das Buch des Lebens die Vergangenheit. Der Influencer soll Daniel immer wieder daran erinnern, wie er leben möchte und was er bereits gelernt hat. Er soll ihn inspirieren und zeigen, was möglich sein könnte, wenn Daniel sich seinen Ängsten stellt und seiner Neugier folgt.",
-  "daniel": "Der Creator darf dieselben Ereignisse anders sehen, scheitern und gewöhnliche Tage erleben. Daniel kann ihm voraus sein. Videos und LifeOS waren Zukunftsideen.",
+  "daniel": "Der Creator darf dieselben Ereignisse anders sehen, scheitern und gewöhnliche Tage erleben. Daniel kann ihm voraus sein. Am 23. Dezember ordnet Daniel den gemeinsamen Kontext für wechselnde KIs ausdrücklich dem bestehenden ICM-Gedanken zu. Life Assistant/LifeOS soll Daten und Prozesse lokal in seiner Hand halten. Adapter übersetzen Formate, verteilen freigegebene Inhalte und holen Rückmeldungen zurück. Diese Grundlage denkt er auch für seine kleinen Städte.",
   "hypothese": "Die erneute Betrachtung einer Programmierentscheidung könnte neue Lösungen sichtbar machen. Der Kiosk ist ein möglicher Testfall. Wirkung offen.",
   "blog": [
+    "2022-01-16 Ziele 2027 Erfahrungen.md",
+    "2026-08-02 Software, die sich selbst kennenlernt.md",
     "2026-12-11 Wenn der Code die Architektur noch nicht kennt.md",
     "2026-08-03 Das Bewusstsein meiner Philosophie.md"
   ],

@@ -1,7 +1,7 @@
 {
   "id": "erzaehlen",
-  "stand": "2026-12-12",
-  "herkunft": "Archivlektüre vom 12. Dezember 2026. Textspuren, keine bestätigte Biografie.",
+  "stand": "2026-12-26",
+  "herkunft": "Archivlektüre vom 12. Dezember und Gespräch zur Software Factory am 26. Dezember 2026",
   "begriffe": [
     "Gespräch",
     "Erzählen",
@@ -15,7 +15,11 @@
     "Gummiente",
     "Weser",
     "Fahrrad",
-    "Radfahren"
+    "Radfahren",
+    "Software Factory",
+    "Automatisierung",
+    "Fog of War",
+    "Depot"
   ],
   "textspur": "Beim Erklären können Lücken sichtbar werden, bevor das Gegenüber eine Lösung hat. Die auf den 22. Dezember datierte Fassung verbindet das mit Programmieren und Radfahren. Vorabtext, keine belegte spätere Erfahrung.",
   "deutung": "Bei einer offenen Erzählung nicht sofort eine Theorie oder Aufgabe liefern. Eine genaue Rückgabe kann für diesen Moment ausreichen.",
@@ -29,10 +33,12 @@
   ],
   "verweise": {
     "creator": "Zweite Perspektive",
-    "sommer": "Sprechen beim Fahren"
+    "sommer": "Sprechen beim Fahren",
+    "passung": "Wie Zusammenspiel Kapazität schafft"
   },
   "modell": [
     "lernen",
     "creator"
-  ]
+  ],
+  "korrektur": "Ich stellte autonomes Entwickeln und unmittelbares Ausprobieren zur Wahl. Daniel will beides. Im Gespräch wie beim Programmieren entdeckt er im Spielen und Verwerfen, worauf er hinauswill. Verstandene Abläufe sollen selbstständig laufen, damit er Entscheidungen nicht wiederholen muss. Mehrere Projekte können zusammen zum Gegenstand des nächsten Experiments werden. Bild dafür ist ein Depot, dessen Erträge neue Möglichkeiten eröffnen."
 }

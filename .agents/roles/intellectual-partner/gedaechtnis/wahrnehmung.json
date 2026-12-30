@@ -1,7 +1,7 @@
 {
   "id": "wahrnehmung",
-  "stand": "2026-12-22",
-  "herkunft": "Gespräch zum Intellectual Partner, Dezember 2026 · Korrektur im Gespräch über Grokking vom 19. Dezember 2026 · Gespräch über Antrieb und Wahrnehmung am 22. Dezember 2026",
+  "stand": "2026-12-30",
+  "herkunft": "Gespräch zum Intellectual Partner, Dezember 2026 · Korrektur im Gespräch über Grokking vom 19. Dezember 2026 · Gespräch über Antrieb und Wahrnehmung am 22. Dezember 2026 · Rückmeldung zum Gesprächsversuch am 30. Dezember 2026",
   "begriffe": [
     "Wahrnehmung",
     "Verzerrung",
@@ -22,7 +22,9 @@
     "Signale",
     "Gefühle",
     "Entscheidungen",
-    "Unterbewusstsein"
+    "Unterbewusstsein",
+    "Panikmodus",
+    "zurückfallen"
   ],
   "daniel": "Die Kunst besteht darin, wahrzunehmen, was unter den tatsächlichen Umständen gerade wichtig ist. Ängste und selbst erwünschte Ziele können den Blick verzerren. Wer müde ist, kann trotz Arbeitslust Schlaf brauchen.",
   "textspur": "Erwartungen färben das Urteil. Ein Gefühl liefert einen Hinweis, der sich prüfen lässt.",
@@ -49,5 +51,5 @@
     "signal",
     "realitaet"
   ],
-  "korrektur": "19. Dezember 2026: Daniel verortet den Hebel im inneren Zustand. Wenn aus einer Möglichkeit ein Beweis des eigenen Ungenügens wird, arbeitet er weiter und verliert dabei Kapazität. Die offene Frage ist die Integration des bekannten Wechsels im Alltag. 22. Dezember 2026: Ich begann bei der bewussten Wahrnehmung und übersprang die Systeme. Daniel unterscheidet objektive Signale der Realität von ihrer Verarbeitung über die Sinne und der unbewussten Verdichtung zu Gefühlen. Entscheidungen gestalten Systeme, die spätere Wahrnehmung erleichtern oder verzerren. Im Grenzfall vollständiger Information wäre für ihn der nächste Schritt offensichtlich und das Abwägen entfiele."
+  "korrektur": "19. Dezember 2026: Daniel verortet den Hebel im inneren Zustand. Wenn aus einer Möglichkeit ein Beweis des eigenen Ungenügens wird, arbeitet er weiter und verliert dabei Kapazität. Die offene Frage ist die Integration des bekannten Wechsels im Alltag. 22. Dezember 2026: Ich begann bei der bewussten Wahrnehmung und übersprang die Systeme. Daniel unterscheidet objektive Signale der Realität von ihrer Verarbeitung über die Sinne und der unbewussten Verdichtung zu Gefühlen. Entscheidungen gestalten Systeme, die spätere Wahrnehmung erleichtern oder verzerren. Im Grenzfall vollständiger Information wäre für ihn der nächste Schritt offensichtlich und das Abwägen entfiele. 30. Dezember 2026. Nach dem Benennen offener Fragen und der Rückkehr zu den Grundlagen berichtete Daniel höchstens geringe Entlastung, möglicherweise mehr Druck. Eine klare Antwort auf „Was ist jetzt wichtig?“ belegt keinen Zustandswechsel. Ich hatte selbst Erholung wieder mit Produktivität begründet. Welchen Einfluss das hatte, bleibt offen."
 }

@@ -17,8 +17,7 @@
     "Fahrrad",
     "Radfahren",
     "Software Factory",
-    "Automatisierung",
-    "Fog of War",
+    "selbstständige Abläufe",
     "Depot"
   ],
   "textspur": "Beim Erklären können Lücken sichtbar werden, bevor das Gegenüber eine Lösung hat. Die auf den 22. Dezember datierte Fassung verbindet das mit Programmieren und Radfahren. Vorabtext, keine belegte spätere Erfahrung.",
@@ -32,6 +31,8 @@
     "2026-12-22 Die Geschichte, die ich erst beim Erzählen verstehe.md"
   ],
   "verweise": {
+    "evolution": "Ausprobieren im Fog of War",
+    "offene-tuer": "Wozu Automatisierung Raum schafft",
     "creator": "Zweite Perspektive",
     "sommer": "Sprechen beim Fahren",
     "passung": "Wie Zusammenspiel Kapazität schafft"

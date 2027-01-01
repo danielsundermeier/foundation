@@ -12,7 +12,7 @@
     "ICM",
     "Datenhoheit",
     "Video",
-    "Kiosk",
+    "Kiosk", "Zahlungswechsel",
     "Programmieren",
     "Perspektive",
     "Gedächtnis"
@@ -39,6 +39,10 @@
     "erzaehlen": "Woher kommt der neue Gedanke?"
   },
   "modell": [
-    "creator"
-  ]
+    "creator",
+    "holon"
+  ],
+  "modellbegriffe": {
+    "holon": ["Programmieren", "Kiosk", "Zahlungswechsel"]
+  }
 }

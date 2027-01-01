@@ -52,8 +52,8 @@ def select(nodes, query, limit):
     scores = {}
     for key, node in nodes.items():
         tags = words(" ".join(node["begriffe"]))
-        body = words(" ".join(node.get(f, "") for f in
-                             ("daniel", "korrektur", "textspur", "deutung", "hypothese")))
+        body = words(" ".join(value for field, value in node.items()
+                             if isinstance(value, str) and field not in {"id", "stand", "herkunft"}))
         score = (words(key) == terms, len(tags & terms),
                  bool(tags & terms and node.get("korrektur")),
                  len({t for t in body & terms if len(t) >= 6}))
@@ -61,6 +61,11 @@ def select(nodes, query, limit):
             scores[key] = score
     ranked = sorted(scores, key=scores.get, reverse=True)
     return [nodes[key] for key in ranked[:limit]]
+
+
+def model_key(node, terms):
+    return next((target for target, tags in node.get("modellbegriffe", {}).items()
+                if terms & words(" ".join(tags))), node["modell"][0])
 
 
 if __name__ == "__main__":
@@ -82,8 +87,7 @@ if __name__ == "__main__":
             for node in result:
                 if node.get("modell"):
                     terms = words(" ".join(args.query))
-                    key = next((target for target, tags in node.get("modellbegriffe", {}).items()
-                                if terms & words(" ".join(tags))), node["modell"][0])
+                    key = model_key(node, terms)
                     file = BLOG.parent / "weltmodell" / "modell" / (key + ".json")
                     if file.is_file():
                         node["modellkontext"] = json.loads(file.read_text(encoding="utf-8"))

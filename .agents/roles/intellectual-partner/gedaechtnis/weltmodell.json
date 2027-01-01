@@ -1,7 +1,7 @@
 {
   "id": "weltmodell",
-  "stand": "2026-12-12",
-  "herkunft": "Gespräch zum Intellectual Partner, Klärung zum Zweck des Weltmodells · Gespräch vom 12. Dezember 2026 zu fünf Fragen",
+  "stand": "2027-01-01",
+  "herkunft": "Gespräch zum Intellectual Partner, Klärung zum Zweck des Weltmodells · Gespräch vom 12. Dezember 2026 zu fünf Fragen · Daniel zur persönlichen KI am 1. Januar 2027",
   "begriffe": [
     "Weltmodell",
     "Philosophie",
@@ -23,10 +23,12 @@
     "Ausgangslagen",
     "Fehlversuche",
     "KI",
-    "Alltagsbegleitung"
+    "Alltagsbegleitung",
+    "verkörpern",
+    "Gedächtnispflege"
   ],
   "daniel": "Das Weltmodell soll der gemeinsame Ort für die aktuelle Philosophie sein. Daraus sollen unter anderem die Bücher vervollständigt werden. Auch der Influencer, Texte, Tweets, Videos, Bilder und Spiele können darauf aufbauen. Jeder trägt für Daniel einen Teil der Wahrheit. Wahrnehmen, experimentieren, lernen und Erfahrungen austauschen hält das gemeinsame Weltmodell veränderbar.",
-  "korrektur": "Das Rollenverzeichnis erinnert an diese Absicht. Es ist kein kanonisches Weltmodell für alle Medien.",
+  "korrektur": "Am 1. Januar 2027 präzisiert Daniel, dass er nach seinem Weltmodell leben möchte und glaubt, dass die Welt so funktioniert. Er möchte mit seinen eigenen Gedanken und Ideen ins Gespräch kommen. Die KI soll daraus selbstständig Entscheidungen und Neues entwickeln und erkennen, welche Erfahrungen sie bewahren sollte. Die bisherige Konzentration auf Medien und ausdrücklich angemahnte Korrekturen greift zu kurz.",
   "deutung": "Das Holon weltmodell ist zuständig. Die ersten Anwendungen sind Buchproben für Play, Multiplayer und Worldbuilding. Ihre Übertragbarkeit bleibt prüfbar.",
   "blog": [
     "2025-04-06 Eudaimonium.md",
@@ -35,6 +37,7 @@
     "2022-12-14 Gesprächspartner.md"
   ],
   "verweise": {
+    "spieler": "Daniels Vermutung zur Rolle des Bewusstseins",
     "creator": "Nutzt das Modell als eine von mehreren Ausdrucksformen",
     "wahrnehmung": "Erster Prüffall für die Bücher",
     "evolution": "Eine Aussage an mehreren Anwendungen erproben",
@@ -42,8 +45,8 @@
     "architekt": "Was trägt uns?"
   },
   "modell": [
-    "buch-des-lebens",
-    "realitaet"
+    "realitaet",
+    "buch-des-lebens"
   ],
   "textspur": " Im April 2025 bereits gewünscht: Ein System, das im Gespräch gepflegt wird, auch wenn wenig Kraft zur Pflege bleibt. Die KI soll Gespräche in durchsuchbare Erfahrungen übersetzen. Suche nach der damaligen Ausgangslage, vergleiche auch erfolglose Versuche und führe zum eigenen Experiment zurück.",
   "modellbegriffe": {

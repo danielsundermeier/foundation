@@ -1,6 +1,6 @@
 import unittest
 
-from kontext import ROOT, check, load, select
+from kontext import ROOT, check, load, select, model_key, words
 
 
 class MemoryTest(unittest.TestCase):
@@ -23,6 +23,18 @@ class MemoryTest(unittest.TestCase):
                 self.assertEqual([x["id"] for x in result], [key])
         self.assertIn("korrektur", select(self.nodes, "Basketball", 1)[0])
         self.assertEqual(select(self.nodes, "Was ist ein Quasar?", 1), [])
+
+    def test_decisions(self):
+        for query, key, model in [
+            ("Philosophie verkörpern", "weltmodell", "realitaet"),
+            ("Muskelaufbau", "weltmodell", "buch-des-lebens"),
+            ("Menschlichkeit KI", "creator", "creator"),
+            ("Programmieren Zahlungswechsel", "creator", "holon"),
+            ("modellübergreifende Persönlichkeit", "creator", "creator"),
+        ]:
+            with self.subTest(query=query):
+                node = select(self.nodes, query, 1)[0]
+                self.assertEqual((node["id"], model_key(node, words(query))), (key, model))
 
     def test_graph(self):
         seen = set()

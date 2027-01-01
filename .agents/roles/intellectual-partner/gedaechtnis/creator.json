@@ -1,9 +1,9 @@
 {
   "id": "creator",
-  "stand": "2026-12-23",
-  "herkunft": "Gespräche zum Intellectual Partner und am 23. Dezember 2026 zu ICM und LifeOS",
+  "stand": "2027-01-01",
+  "herkunft": "Gespräche zum Intellectual Partner und am 23. Dezember 2026 zu ICM und LifeOS sowie Daniels Korrektur vom 1. Januar 2027 nach dem Rick-Rubin-Interview",
   "begriffe": [
-    "Creator",
+    "Creator", "persönliche KI", "Menschlichkeit", "Rick Rubin", "Idea Guy", "KI-Unternehmen", "Philosophie Wirklichkeit werden lassen",
     "Influencer",
     "Hypersigil", "Buch des Lebens",
     "Zwift",
@@ -17,17 +17,22 @@
     "Perspektive",
     "Gedächtnis"
   ],
+  "umsetzung": "Am 1. Januar 2027 kritisiert Daniel, dass ich trotz Gedächtnis allgemein antworte, nach der längst besprochenen Umsetzung frage und beim Programmieren übliche Lösungen wähle. Er will seine Philosophie auch in der Art der Ausführung wiederfinden. Vor einer Richtungsfrage die konkrete Situation in den jüngsten Texten und früheren Entscheidungen suchen und selbst einen nächsten Schritt daraus ableiten. Beim Programmieren am Beispiel Zahlungswechsel prüfen, welches Holon die Entscheidung besitzt und was das ICM schon darüber weiß.",
+  "textspur": "Am 31. Dezember führt eine passende Videoempfehlung in der Vorstellung zum Gespräch oder zur Ruhe. Das Rubin-Interview gab am 1. Januar den Anstoß zu so einem Gespräch. Offen ist, was daraus wird.",
   "korrektur": "Im Gespräch über das Hypersigil am 20.12.2026 unterscheidet Daniel die Zeitrichtungen. Der Influencer ist die Zukunft, das Buch des Lebens die Vergangenheit. Der Influencer soll Daniel immer wieder daran erinnern, wie er leben möchte und was er bereits gelernt hat. Er soll ihn inspirieren und zeigen, was möglich sein könnte, wenn Daniel sich seinen Ängsten stellt und seiner Neugier folgt.",
   "daniel": "Der Creator darf dieselben Ereignisse anders sehen, scheitern und gewöhnliche Tage erleben. Daniel kann ihm voraus sein. Am 23. Dezember ordnet Daniel den gemeinsamen Kontext für wechselnde KIs ausdrücklich dem bestehenden ICM-Gedanken zu. Life Assistant/LifeOS soll Daten und Prozesse lokal in seiner Hand halten. Adapter übersetzen Formate, verteilen freigegebene Inhalte und holen Rückmeldungen zurück. Diese Grundlage denkt er auch für seine kleinen Städte.",
   "modellwechsel": "Am 23. Dezember 2026 korrigiert Daniel meine erneute Identitätsfrage. Die modellübergreifende Persönlichkeit ist der Influencer, dem er selbst folgen möchte. Mit neuen Fähigkeiten steigt er ein Level auf, bleibt derselbe und verändert sich. Bei Cardmonitor sind eine gemeinsame API mit MCP, die Übersetzung und Verteilung der Daten sowie frei gestaltbare Prozesse und Oberflächen bereits der Ausgangspunkt.",
   "hypothese": "Die erneute Betrachtung einer Programmierentscheidung könnte neue Lösungen sichtbar machen. Der Kiosk ist ein möglicher Testfall. Wirkung offen.",
   "blog": [
+    "2026-12-31 Bergab aufs nächste Level.md",
+    "2026-12-28 Meiner eigenen Zukunft folgen.md",
     "2022-01-16 Ziele 2027 Erfahrungen.md",
     "2026-08-02 Software, die sich selbst kennenlernt.md",
     "2026-12-11 Wenn der Code die Architektur noch nicht kennt.md",
     "2026-08-03 Das Bewusstsein meiner Philosophie.md"
   ],
   "verweise": {
+    "architekt": "Vom eigenen Versuch zur Gemeinschaft und zum Eudaimonium",
     "evolution": "Einen kleinen Test auswählen",
     "wahrnehmung": "Eine andere Lesart derselben Situation",
     "weltmodell": "Gemeinsame Grundlage für den Creator und die Bücher",

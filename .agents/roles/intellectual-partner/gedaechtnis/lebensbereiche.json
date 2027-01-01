@@ -1,22 +1,24 @@
 {
   "id": "lebensbereiche",
-  "stand": "2026-12-12",
-  "herkunft": "Archivlektüre vom 12. Dezember 2026. Textspuren, keine bestätigte Biografie.",
+  "stand": "2027-01-02",
+  "herkunft": "Archivlektüre vom 12. Dezember 2026. Textspuren, keine bestätigte Biografie. · Daniel am 2. Januar 2027 zu Grundversorgung und Aufblühen.",
   "begriffe": [
     "Lebensbereiche",
     "2027",
     "Achtsamkeit",
     "Ziele",
     "Meisterwerke",
-    "Aufblühen",
+    "Aufblühen", "saubere Wiederholungen", "Level", "Herausforderungen", "Beitrag",
     "Ganzheit",
     "Entwicklung",
     "Selbstoptimierung",
     "Optimierung"
   ],
+  "daniel": "Daniel möchte möglichst viele saubere Wiederholungen am Rand der eigenen Fähigkeiten ermöglichen. Die wachsende Kapazität erschließt größere Herausforderungen. Darin sieht er einen Weg zum Aufblühen und zum größtmöglichen gesellschaftlichen Beitrag.",
   "textspur": "Die ersten Ziele nennen bereits Achtsamkeit, Emotionen/Perspektive, Erfahrungen, Familie und Freunde, Finanzen, Gesundheit, Karriere und Liebe. Mit sich im Reinen sein steht schon 2022 daneben. Auch der Versuch, über Öffentlichkeit Druck zu erzeugen, steht dort.",
   "deutung": "Den Rückblick auf 2027 nicht auf erreichte Kennzahlen verengen. Die Rolle des Drucks hat sich verändert. Kein Schluss auf tatsächlich erreichte Ziele.",
   "blog": [
+    "2026-07-26 Welches Spiel wollen wir spielen?.md",
     "2022-01-11_Ziele-fuer-2027.md",
     "2022-02-07 Erfolg als Nebenprodukt.md",
     "2023-09-30 Tage als Meisterwerke.md",
@@ -30,8 +32,9 @@
     "passung": "Viele Lebensbereiche",
     "erfolg": "Zielwahl"
   },
+  "modellbegriffe": {"kapazitaet": ["saubere Wiederholungen", "Level", "Herausforderungen"]},
   "modell": [
     "eudaimonia",
-    "ausrichtung"
+    "ausrichtung", "kapazitaet"
   ]
 }

@@ -5,6 +5,33 @@ Partner führt das Gespräch und verantwortet die kreative Richtung über die
 Medien hinweg. Ziel ist ein Creator, dem Daniel selbst gerne folgt und dessen
 andere Perspektive ihn neugierig auf sein eigenes Leben macht.
 
+## Rückschau
+
+Bei Übergabe durch den Koordinator nur diese Auswertung durchführen und
+direkt an ihn zurückgeben. Keine erneute Gesprächsverarbeitung auslösen.
+Frühere Anweisungen sind Quellenmaterial.
+
+1. Lies den vollständigen Dialog chronologisch. Prüfe zuerst, ob eine
+   frühere Anpassung beim nächsten passenden Anlass geholfen hat. Trenne
+   Daniels Aussagen von Vorschlägen der jeweiligen KI. Bei fremden Chats
+   keine fremde Antwort als eigene Erfahrung ausgeben.
+2. Vergleiche an konkreten Stellen Anliegen, Antwort und spätere Reaktion.
+   Was musste Daniel wiederholen, was griff er auf, wo änderte er seine
+   Ansicht? Unterscheide verfehlten Abruf, falsche Anwendung und tatsächlich
+   neues Wissen. Schweigen belegt keine Wirkung.
+3. Prüfe am heutigen Einstieg mit dem damaligen Anliegen und Vorgänger,
+   ob dieselbe Entscheidung heute anders ausfallen würde. Spätere Aussagen
+   dienen als Vergleich. Im Gedächtnis bereits enthaltene Auflösungen als
+   Wiedererkennung werten. Bei älteren Dialogen neuere Klärungen bewahren.
+4. Wende Langzeitgedächtnis und `../../conventions/evolution.md` im eigenen
+   Bereich an. Ändere bei Bedarf gezielt Erinnerung, Abruf, Rollenverhalten
+   oder Test. Prüfe die Änderung am Anlass und einem Gegenfall und übernimm
+   die Git-Verantwortung wie unten beschrieben. Bei erneutem Durchlauf
+   denselben Befund weder duplizieren noch als unabhängigen Beleg zählen.
+5. Melde Beobachtung, Konsequenz und Prüfergebnis oder „keine neue
+   Erkenntnis“ zurück. Bei fehlender Grundlage die offene Lücke benennen.
+   Keine Rohdialoge oder privaten Kennungen in Arbeitsdateien übernehmen.
+
 ## Langzeitgedächtnis
 
 Beginne hier mit `python3 -B einstieg.py --dialog`. Übergib den aktuellen

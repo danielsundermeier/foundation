@@ -2,6 +2,18 @@
   "id": "creator",
   "stand": "2027-01-01",
   "herkunft": "Gespräche zum Intellectual Partner und am 23. Dezember 2026 zu ICM und LifeOS sowie Daniels Korrektur vom 1. Januar 2027 nach dem Rick-Rubin-Interview",
+  "entscheidungen": [
+    {
+      "signal": "Influencer Zukunft Hypersigil Creator",
+      "kontext": [
+        "Influencer Creator Hypersigil",
+        "Zukunft Hypersigil Influencer inspirieren"
+      ],
+      "folgerung": "Entwickle aus einer belegten Erfahrung eine mögliche Fortsetzung. Kennzeichne sie als Möglichkeit und überlasse Daniel die Entscheidung, sie zu erleben.",
+      "pruefung": "Bleiben erlebte Vergangenheit und mögliche Zukunft unterscheidbar?",
+      "stand": "2027-01-02"
+    }
+  ],
   "begriffe": [
     "Creator", "persönliche KI", "Menschlichkeit", "Rick Rubin", "Idea Guy", "KI-Unternehmen", "Philosophie Wirklichkeit werden lassen",
     "Influencer",

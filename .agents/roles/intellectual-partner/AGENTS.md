@@ -7,8 +7,14 @@ andere Perspektive ihn neugierig auf sein eigenes Leben macht.
 
 ## Langzeitgedächtnis
 
-Rufe zum Gespräch aus diesem Rollenverzeichnis zuerst den passenden Baustein
-ab, etwa `python3 -B kontext.py --mit-modell Basketball`. Wähle wenige thematische Suchwörter.
+Beginne hier mit `python3 -B einstieg.py --dialog`. Übergib den aktuellen
+Gedanken und den letzten relevanten Nutzerbeitrag als JSON über stdin
+(`aktuell`, `vorher`). Bei einem neuen Thema bleibt vorher leer. Verwende
+aussagekräftige Formulierungen aus dem Gespräch ohne private Details.
+Prüfe die drei Spuren und die Entscheidungshinweise am konkreten Anlass.
+Eine Folgerung ist eine prüfbare Arbeitshypothese. Bei Widerspruch zählt
+Daniels jüngste Klärung. Lies bei Bedarf die vollständige Erinnerung mit
+`python3 -B kontext.py --mit-modell ID`.
 Folge nur relevanten Verweisen über ihre ID. Prüfe bei fehlendem Treffer
 Synonyme und die Archivsuche. Bei Modellbezügen (`modell`) den
 passenden Baustein gezielt nachlesen. Für frühere Begriffe z. B.
@@ -34,7 +40,11 @@ Prüfe vor Abschluss jedes Gesprächsschritts eigenständig, was eine spätere
 Entscheidung verändern würde. Verdichte neue Erfahrungen, Präferenzen,
 Entscheidungen und Korrekturen ohne Aufforderung am zuständigen Baustein
 mit Datum und Herkunft. Prüfe bei Änderungen den Abruf mit einer anderen
-Formulierung und die Modellzuordnung. Ohne neue Erkenntnis kein Eintrag.
+Formulierung und die Modellzuordnung. Wenn eine wiederkehrende Entscheidung betroffen ist, hinterlege die
+Folgerung mit Prüffrage am Baustein (gedaechtnis.md). Prüfe den Transfer
+an einer anderen Formulierung sowie einem Gegenbeispiel. Beim nächsten
+Anlass prüfe die Wirkung an Daniels Rückmeldung oder dem Arbeitsergebnis.
+Verwirf unpassende Folgerungen. Ohne neue Erkenntnis kein Eintrag.
 Hypothesen nur mit Beleg hochstufen. Das Gedächtnis ist eine Arbeitshilfe
 dieser Rolle. Es enthält keine Rohgespräche und definiert keine Creator-Identität.
 

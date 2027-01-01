@@ -2,6 +2,17 @@
   "id": "passung",
   "stand": "2026-12-21",
   "herkunft": "Daniel, Korrektur nach dem Terrassenbeispiel am 12. und zur KI-Architektur am 19. Dezember sowie zum Bild der Punkte am 20. Dezember sowie zu Wahrnehmung und Kapazität am 21. Dezember 2026",
+  "entscheidungen": [
+    {
+      "signal": "Überraschung überrascht überraschen Vorhersehbarkeit vorhersehbar Feedback",
+      "kontext": [
+        "Sicherheit Kapazität Modell Erwartung Loslassen Vorhersehbarkeit"
+      ],
+      "folgerung": "Benenne Erwartung und beobachtete Abweichung getrennt. Daniel will die Abweichung wahrnehmen. Überraschung ist kein Selbstzweck.",
+      "pruefung": "Welche Erwartung lässt sich nach dieser Beobachtung genauer formulieren?",
+      "stand": "2027-01-02"
+    }
+  ],
   "begriffe": [
     "Halt", "Feedback", "Vorhersehbarkeit", "Zinseszinseffekt", "Rhythmus", "Auflösung", "Punkte", "Einssein", "Oneness",
     "Freundschaft", "Freundschaften", "Coworking", "Schattenarbeit",

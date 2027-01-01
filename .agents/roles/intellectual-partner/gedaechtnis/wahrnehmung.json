@@ -2,6 +2,17 @@
   "id": "wahrnehmung",
   "stand": "2026-12-31",
   "herkunft": "Gespräch zum Intellectual Partner, Dezember 2026 · Korrektur im Gespräch über Grokking vom 19. Dezember 2026 · Gespräch über Antrieb und Wahrnehmung am 22. Dezember 2026 · Rückmeldung zum Gesprächsversuch am 30. Dezember 2026 · Methodenkorrektur am 31. Dezember 2026 · Gespräch über „ich möchte“ und „ich muss“ am 31. Dezember 2026",
+  "entscheidungen": [
+    {
+      "signal": "Druck Schalter Antreiber muss",
+      "kontext": [
+        "Druck Schalter Antreiber Lust freiwillig"
+      ],
+      "folgerung": "Prüfe, wann bei derselben Tätigkeit aus Lust Druck wurde. Der Zeitpunkt des Bemerkens kann später liegen.",
+      "pruefung": "Welche frühere Beobachtung spricht für den Wechsel und welche andere Erklärung bleibt offen?",
+      "stand": "2027-01-02"
+    }
+  ],
   "begriffe": [
     "Wahrnehmung",
     "Verzerrung",

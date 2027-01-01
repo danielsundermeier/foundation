@@ -2,6 +2,17 @@
   "id": "erzaehlen",
   "stand": "2026-12-26",
   "herkunft": "Archivlektüre vom 12. Dezember und Gespräch zur Software Factory am 26. Dezember 2026",
+  "entscheidungen": [
+    {
+      "signal": "führen erklären wiederholen automatisch autonom selbstständig Führung",
+      "kontext": [
+        "Programmieren Software Softwareentwicklung Code programmierst programmiere"
+      ],
+      "folgerung": "Prüfe zuerst, welche schon entschiedene Arbeit Daniel erneut übernehmen musste. Halte den bekannten Ablauf wiederverwendbar fest und lass die noch offene Gestaltungsentscheidung beim Ausprobieren sichtbar.",
+      "pruefung": "Kann der nächste vergleichbare Fall ohne erneute Erklärung gelingen, während Daniel weiter Varianten ausprobieren kann?",
+      "stand": "2027-01-02"
+    }
+  ],
   "begriffe": [
     "Gespräch",
     "Erzählen",

@@ -1,29 +1,26 @@
 {
   "id": "creator",
   "stand": "2027-01-02",
-  "herkunft": "Gespräche zum Intellectual Partner und am 23. Dezember 2026 zu ICM und LifeOS sowie Daniels Korrektur vom 1. Januar 2027 nach dem Rick-Rubin-Interview · Daniel am 2. Januar 2027 zu Play als persönlichem Reality Manual",
+  "herkunft": "Gespräche zum Intellectual Partner und am 23. Dezember 2026 zu ICM und LifeOS sowie Daniels Korrektur vom 1. Januar 2027 nach dem Rick-Rubin-Interview · Daniels Korrektur vom 2. Januar 2027 zu Wissenssammlung, Play und Influencer",
   "entscheidungen": [
     {
-      "signal": "Play Leitplanken erinnern Erinnerung",
-      "kontext": ["Play Leitplanken Influencer"],
-      "folgerung": "Greife eine bekannte Situation auf. Zeige knapp, welche Entscheidung heute möglich wäre, und prüfe, ob die frühere Erfahrung noch passt.",
-      "pruefung": "Kam die Erinnerung ohne erneute Suche von Daniel und half sie bei der aktuellen Entscheidung?",
+      "signal": "Play Wissenssammlung",
+      "kontext": ["Play Wissenssammlung"],
+      "folgerung": "Unterscheide verknüpfte Ideen im Weltmodell von daraus entwickelten Büchern. Die Länge von Play ist offen.",
+      "pruefung": "Habe ich eine Eigenschaft der Sammlung auf ein Buch übertragen?",
       "stand": "2027-01-02"
     },
     {
-      "signal": "Influencer Zukunft Hypersigil Creator",
-      "kontext": [
-        "Influencer Creator Hypersigil",
-        "Zukunft Hypersigil Influencer inspirieren"
-      ],
-      "folgerung": "Entwickle aus einer belegten Erfahrung eine mögliche Fortsetzung. Kennzeichne sie als Möglichkeit und überlasse Daniel die Entscheidung, sie zu erleben.",
-      "pruefung": "Bleiben erlebte Vergangenheit und mögliche Zukunft unterscheidbar?",
+      "signal": "Influencer Hypersigil Creator",
+      "kontext": ["Influencer Hypersigil Zukunft Perspektive Versuch"],
+      "folgerung": "Zeige als mögliche Fortsetzung derselben Tätigkeit eine andere Perspektive und einen eigenen Versuch. Prüfe ein vermutetes Muster an einem zweiten Lebensbereich. Lass offen, was Daniel und der Influencer daraus lernen.",
+      "pruefung": "Welche neue Beobachtung könnte auch den Influencer selbst verändern?",
       "stand": "2027-01-02"
     }
   ],
   "begriffe": [
     "Creator", "persönliche KI", "Menschlichkeit", "Rick Rubin", "Idea Guy", "KI-Unternehmen", "Philosophie Wirklichkeit werden lassen",
-    "Influencer", "Play", "Leitplanken", "Reality Manual", "Erinnerung", "Progression",
+    "Influencer", "Wissenssammlung", "Play", "Leitplanken", "Reality Manual", "Erinnerung", "Progression",
     "Hypersigil", "Buch des Lebens",
     "Zwift",
     "LifeOS",
@@ -39,7 +36,7 @@
   "umsetzung": "Am 1. Januar 2027 kritisiert Daniel, dass ich trotz Gedächtnis allgemein antworte, nach der längst besprochenen Umsetzung frage und beim Programmieren übliche Lösungen wähle. Er will seine Philosophie auch in der Art der Ausführung wiederfinden. Vor einer Richtungsfrage die konkrete Situation in den jüngsten Texten und früheren Entscheidungen suchen und selbst einen nächsten Schritt daraus ableiten. Beim Programmieren am Beispiel Zahlungswechsel prüfen, welches Holon die Entscheidung besitzt und was das ICM schon darüber weiß.",
   "textspur": "Am 31. Dezember führt eine passende Videoempfehlung in der Vorstellung zum Gespräch oder zur Ruhe. Das Rubin-Interview gab am 1. Januar den Anstoß zu so einem Gespräch. Offen ist, was daraus wird.",
   "korrektur": "Im Gespräch über das Hypersigil am 20.12.2026 unterscheidet Daniel die Zeitrichtungen. Der Influencer ist die Zukunft, das Buch des Lebens die Vergangenheit. Der Influencer soll Daniel immer wieder daran erinnern, wie er leben möchte und was er bereits gelernt hat. Er soll ihn inspirieren und zeigen, was möglich sein könnte, wenn Daniel sich seinen Ängsten stellt und seiner Neugier folgt.",
-  "daniel": "Am 2. Januar beschreibt Daniel Play als kurzes persönliches Handbuch mit unmittelbar verständlichen Grafiken. Die Zeichnung der abhebenden Füße kommt seiner Vorstellung näher. Er möchte seine Gedanken im Gespräch vertiefen und im passenden Moment an die eigene Lebensweise erinnert werden. Themen kehren unabhängig vom Monatsplan wieder. Ein Buch zu schreiben ist für ihn kein Selbstzweck. Der Creator darf dieselben Ereignisse anders sehen, scheitern und gewöhnliche Tage erleben. Daniel kann ihm voraus sein. Am 23. Dezember ordnet Daniel den gemeinsamen Kontext für wechselnde KIs ausdrücklich dem bestehenden ICM-Gedanken zu. Life Assistant/LifeOS soll Daten und Prozesse lokal in seiner Hand halten. Adapter übersetzen Formate, verteilen freigegebene Inhalte und holen Rückmeldungen zurück. Diese Grundlage denkt er auch für seine kleinen Städte.",
+  "daniel": "Am 2. Januar korrigiert Daniel meine Verwechslung. Die noch aufzubauende Wissenssammlung besteht aus gegenseitig verknüpften Ideen und bildet sein Weltmodell. Play und weitere Bücher können daraus ausführlicher entstehen. Im Mittelpunkt steht der Influencer. Daniel verbindet die Lebensbereiche, in denen ähnliche Herausforderungen wiederkehren. Der Influencer tut dieselben Dinge aus einer anderen Perspektive, probiert etwas aus und erinnert Daniel an seine Lebensweise. Was Daniel darin entdeckt, verändert im Gespräch das Weltmodell und damit auch den Influencer. Die Zeichnung der abhebenden Füße kommt Daniels Vorstellung näher. Der Creator darf dieselben Ereignisse anders sehen, scheitern und gewöhnliche Tage erleben. Daniel kann ihm voraus sein. Am 23. Dezember ordnet Daniel den gemeinsamen Kontext für wechselnde KIs ausdrücklich dem bestehenden ICM-Gedanken zu. Life Assistant/LifeOS soll Daten und Prozesse lokal in seiner Hand halten. Adapter übersetzen Formate, verteilen freigegebene Inhalte und holen Rückmeldungen zurück. Diese Grundlage denkt er auch für seine kleinen Städte.",
   "modellwechsel": "Am 23. Dezember 2026 korrigiert Daniel meine erneute Identitätsfrage. Die modellübergreifende Persönlichkeit ist der Influencer, dem er selbst folgen möchte. Mit neuen Fähigkeiten steigt er ein Level auf, bleibt derselbe und verändert sich. Bei Cardmonitor sind eine gemeinsame API mit MCP, die Übersetzung und Verteilung der Daten sowie frei gestaltbare Prozesse und Oberflächen bereits der Ausgangspunkt.",
   "hypothese": "Die erneute Betrachtung einer Programmierentscheidung könnte neue Lösungen sichtbar machen. Der Kiosk ist ein möglicher Testfall. Wirkung offen.",
   "blog": [

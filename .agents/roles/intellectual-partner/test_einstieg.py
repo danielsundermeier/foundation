@@ -35,6 +35,12 @@ class EinstiegTest(unittest.TestCase):
                   "Wir wollen erklären wie gute Bedingungen im Alltag dazu führen dass mehr Kapazität für Freunde entsteht."]:
             self.assertFalse(context(self.nodes, q, "Software")["entscheidungen"])
 
+    def test_play_and_creator(self):
+        for topic, expected in [("Play", "Büchern"), ("Influencer", "Versuch")]:
+            hints = context(self.nodes, topic)["entscheidungen"]
+            self.assertEqual(len(hints), 1)
+            self.assertIn(expected, hints[0]["folgerung"])
+
     def test_model(self):
         item = context(self.nodes, "Zahlungswechsel am Kiosk")["kontext"][0]
         self.assertEqual(item["modell"]["id"], "holon")
